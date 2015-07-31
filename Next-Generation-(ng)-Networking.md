@@ -1,1 +1,1 @@
-Networking info page
+The network protocol registry allows a thread to register an interface for a particular protocol. See ng_netreg_register().
