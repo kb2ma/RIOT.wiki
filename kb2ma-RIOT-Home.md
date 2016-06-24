@@ -1,2 +1,0 @@
-## GNRC CoAP
-* Status
