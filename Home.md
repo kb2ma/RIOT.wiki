@@ -1,1 +1,2 @@
-Welcome to the RIOT wiki!
+## GNRC CoAP
+* Status
