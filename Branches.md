@@ -1,6 +1,6 @@
 ## gcoap
 Related to GNRC CoAP
-* gcoap/2016.04-branch -- Development on upstream 2016.04-branch
+* gcoap/2016.04-branch -- Development on upstream 2016.04-branch; main development occurs here
 * gcoap/master -- Test on upstream master
 
 ## nethead
