@@ -1,1 +1,0 @@
-The network protocol registry allows a thread to register an interface for a particular protocol. In particular, this registration allows the thread to receive a reply message, for example to a ping request. See ng_netreg_register().
