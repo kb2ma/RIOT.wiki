@@ -2,5 +2,5 @@ I am using Kaspar Schleiser's [nanocoap](https://github.com/kaspar030/sock/tree/
 
 nanocoap.c/.h need a copyright header.
 
-Remove dependency on posix_sockets. 
+Removed dependency on posix_sockets. 
 
