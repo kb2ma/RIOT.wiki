@@ -2,5 +2,5 @@ I am using Kaspar Schleiser's [nanocoap](https://github.com/kaspar030/sock/tree/
 
 nanocoap.c/.h need a copyright header.
 
-Removed dependency on posix_sockets. 
+Removed dependency on posix_sockets. Don't use arpa/inet.h header. Use HTONS from byteorder.h rather then htons(). Define ssize_t.
 
