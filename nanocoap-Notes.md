@@ -8,3 +8,4 @@ Added many #defines for CoAP codes. Move all such defines here? There also are a
 
 coap_parse() -- Set the payload length to zero at the top in case there is not a payload for the response. Also set the value for the token pointer. Add handling for content format with value length of zero.
 
+coap_put_option...() functions are nice! However, there are some small problems. Refer to diff.
