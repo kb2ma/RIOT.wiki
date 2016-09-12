@@ -4,7 +4,7 @@ nanocoap.c/.h need a copyright header.
 
 Removed dependency on posix_sockets. Don't use arpa/inet.h header. Use HTONS from byteorder.h rather then htons(). Define ssize_t.
 
-Added many #defines for CoAP codes. Move all such defines here? I put the Content-Format codes in gcoap's header because they did not exist at all in nanocoap's header.
+Added many #defines for CoAP codes. Move all such defines here? There also are a few values with different names in nanocoap vs. gcoap.
 
-Set the payload length to zero at the top of coap_parse() in case there is not a payload for the response.
+coap_parse() -- Set the payload length to zero at the top in case there is not a payload for the response. Also set the value for the token pointer. Add handling for content format with value length of zero.
 
