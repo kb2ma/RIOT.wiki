@@ -3,7 +3,7 @@ As of 2016-09-04, refactored gcoap to use Kaspar Schleiser's nanocoap for base C
 Presently, have implemented simple server operation in the [gcoap/nano/2016.07-branch](https://github.com/kb2ma/RIOT/tree/gcoap/nano/2016.07-branch). See [Issues](https://github.com/kb2ma/RIOT/issues) for open tasks.
 
 ## Major Features ToDo
-1. Server operation -- what more to add here?
-1. Client operation
+1. Client operation -- in progress
 1. Observe protocol (RFC 7641)
+1. Block protocol (RFC 7959)
 1. Confirmable messaging -- message type CON/ACK
