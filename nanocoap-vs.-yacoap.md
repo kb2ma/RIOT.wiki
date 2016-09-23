@@ -5,4 +5,4 @@ We would like to support both nanocoap and yacoap within gcoap. It turns out tha
 | nanocoap  | yacoap | Notes |
 | ------------- | ------------- | ---------- |
 | coap_parse()  | coap_parse()  | Differ only in pkt struct and order of params |
-| coap_handle_req()<br>Provides a single pkt for read and write  | coap_handle_request()<br>Provides separate pkts for read and write; includes an array of resource structs  | nanocoap uses an internal array of 'endpoints', which are like resources. Both libraries assume that the server provides resources only for the current application. There is no notion of registering endpoints. So, there may be more than one server.  |
+| coap_handle_req()<br>Provides a single pkt for read and write  | coap_handle_request()<br>Provides separate pkts for read and write; includes an array of resource structs  | nanocoap uses an internal array of 'endpoints', which are like resources. Both libraries assume that the server provides resources only for the current application. There is no notion of registering endpoints. They both seem designed to expect multiple servers.  |
