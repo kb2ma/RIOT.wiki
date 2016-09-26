@@ -12,8 +12,7 @@ We would like to support both nanocoap and yacoap within gcoap. It turns out tha
 
 | nanocoap  | yacoap | Notes and gcoap |
 | ------------- | ------------- | ---------- |
-| `coap_build_hdr()` | `coap_make_request()` | |
-| `coap_put_option_url()` | N/A | |
+| `coap_build_hdr()`<br>`coap_put_option_url()` | `coap_make_request()` | |
 | N/A <br>Does not support request payload. | `coap_build()` | |
 
 ## Incoming Response
