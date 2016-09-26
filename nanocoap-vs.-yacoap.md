@@ -2,8 +2,23 @@ We would like to support both nanocoap and yacoap within gcoap. It turns out tha
 
 ## Incoming Request
 
-| nanocoap  | yacoap | Notes |
+| nanocoap  | yacoap | Notes and gcoap |
 | ------------- | ------------- | ---------- |
-| coap_parse()  | coap_parse()  | Differ only in pkt struct and order of params |
-| coap_handle_req()<br>Provides a single pkt for read and write  | coap_handle_request()<br>Provides separate pkts for read and write; includes an array of resource structs  | nanocoap uses an internal array of 'endpoints', which are like resources. Both libraries assume that the server provides resources only for the current application. There is no notion of registering endpoints. They both seem designed to expect multiple servers running on separate ports. For yacoap, this approach also means multiple threads. |
-| coap_build_reply()<br>Assumes this function is called by the request callback. | coap_build()<br>Expects the server to call this after the request callback. |  |
+| `coap_parse()`  | `coap_parse()`  | Differ only in pkt struct and order of params.<br>gcoap uses nanocoap `coap_parse()`. |
+| `coap_handle_req()`<br>Callback provides a single coap_pkt_t for read and write. | `coap_handle_request()`<br>Callback provides separate pkts for read and write, and includes an array of resource structs. | nanocoap uses an internal array of 'endpoints', which are like resources. Both libraries assume that the server provides resources only for the current application. There is no notion of registering endpoints. They both seem designed to expect multiple servers running on separate ports. For yacoap, this approach also means multiple threads.<br>gcoap uses its own `_handle_req()`, which finds the callback from its list of external arrays of endpoints, which means only a single server is required. Endpoint arrays are registered with `gcoap_register_listener()`.|
+| `coap_build_reply()`<br>Assumes this function is called by the request callback. | `coap_build()`<br>Expects the server to call this after the request callback. | gcoap calls its internal `_build_packet()`. |
+
+## Outgoing Request
+
+| nanocoap  | yacoap | Notes and gcoap |
+| ------------- | ------------- | ---------- |
+| `coap_build_hdr()` | `coap_make_request()` | |
+| `coap_put_option_url()` | N/A | |
+| N/A <br>Does not support request payload. | `coap_build()` | |
+
+## Incoming Response
+
+| nanocoap  | yacoap | Notes and gcoap |
+| ------------- | ------------- | ---------- |
+| `coap_parse()` | `coap_parse()` | |
+| N/A <br>Does not support generic response handling. | `coap_handle_response()` <br>Executes callback in coap_resource_t. Expects only a single outstanding request. | |
