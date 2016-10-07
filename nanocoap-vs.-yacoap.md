@@ -14,12 +14,13 @@ We would like to support both nanocoap and yacoap within gcoap. It turns out tha
 
 | nanocoap  | yacoap | Notes and gcoap |
 | ------------- | ------------- | ---------- |
-| `coap_build_hdr()`<br>`coap_put_option_url()` | `coap_make_request()` | `gcoap_req_format()`<br>`gcoap_req_content()` |
-| N/A <br>Does not support request payload. | `coap_build()` | `gcoap_build_packet()` |
+| `coap_build_hdr()`<br>`coap_put_option_url()` | `coap_make_request()` | Callback must execute `gcoap_req_format()` and optionally `gcoap_req_content()` for a payload. |
+| N/A <br>Does not support request payload. | `coap_build()` | `gcoap_req_finish()` |
+| `sock_udp_send()` | `send_to()` | `gcoap_req_send()`, whose parameters includes the handler when response received. |
 
 ## Incoming Response
 
 | nanocoap  | yacoap | Notes and gcoap |
 | ------------- | ------------- | ---------- |
 | `coap_parse()` | `coap_parse()` | `coap_parse()` |
-| N/A <br>Does not support generic response handling. | `coap_handle_response()` <br>Executes callback in coap_resource_t. Expects only a single outstanding request. | gcoap finds the memo for the request, with `_find_req_memo()`. <br>gcoap then executes the callback from the response handler. |
+| N/A <br>Does not support generic response handling. | `coap_handle_response()` <br>Executes callback in coap_resource_t. Expects only a single outstanding request. | gcoap finds the memo for the request, with `_find_req_memo()`. <br>gcoap then executes the callback passed in to `gcoap_req_send()`. |
