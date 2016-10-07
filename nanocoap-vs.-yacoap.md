@@ -4,9 +4,10 @@ We would like to support both nanocoap and yacoap within gcoap. It turns out tha
 
 | nanocoap  | yacoap | Notes and gcoap |
 | ------------- | ------------- | ---------- |
-| `coap_parse()`  | `coap_parse()`  | Differ only in pkt struct and order of params.<br>gcoap uses nanocoap `coap_parse()`. |
-| `coap_handle_req()`<br>Callback provides a single coap_pkt_t for read and write. | `coap_handle_request()`<br>Callback provides separate pkts for read and write, and includes an array of resource structs. | nanocoap uses an internal array of 'endpoints', which are like resources. Both libraries assume that the server provides resources only for the current application. There is no notion of registering endpoints. They both seem designed to expect multiple servers running on separate ports. For yacoap, this approach also means multiple threads.<br>gcoap uses its own `_handle_req()`, which finds the callback from its list of external arrays of endpoints, which means only a single server is required. Endpoint arrays are registered with `gcoap_register_listener()`.|
-| `coap_build_reply()`<br>Assumes this function is called by the request callback. | `coap_build()`<br>Expects the server to call this after the request callback. | gcoap calls its own `gcoap_build_packet()`. |
+| `coap_parse()`  | `coap_parse()`  | Differ only in pkt struct and order of params. |
+| `coap_handle_req()`<br>Callback provides a single coap_pkt_t for read and write. | `coap_handle_request()`<br>Callback provides separate pkts for read and write, and includes an array of resource structs. | nanocoap uses an internal array of 'endpoints', which are like resources. Both libraries assume that the server provides resources only for the current application. There is no notion of registering endpoints. They both seem designed to expect multiple servers running on separate ports. For yacoap, this approach also means multiple threads.<br>gcoap uses its own internal `_handle_req()`, which finds the callback from its list of external arrays of endpoints, which means only a single server is required. Endpoint arrays are registered with `gcoap_register_listener()`.|
+| `coap_build_reply()`<br>Assumes this function is called by the request callback. | `coap_build()`<br>Expects the server to call this after the request callback. | gcoap calls its own internal `_finish_packet()`. |
+| `sock_udp_send()` | `sendto()` | `_send_resp()`<br>All three functions require only buffer, length, and destination address/port. |
 
 ## Outgoing Request
 
