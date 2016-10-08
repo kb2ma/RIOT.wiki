@@ -14,13 +14,13 @@ We would like to support both nanocoap and yacoap within gcoap. It turns out tha
 
 | nanocoap  | yacoap | Notes and gcoap |
 | ------------- | ------------- | ---------- |
-| `coap_build_hdr()`<br>`coap_put_option_url()` | `coap_make_request()` | Callback must execute `gcoap_req_format()` and optionally `gcoap_req_content()` for a payload. |
-| N/A <br>Does not support request payload. | `coap_build()` | `gcoap_req_finish()` |
-| `sock_udp_send()` | `send_to()` | `gcoap_req_send()`<br>All three functions require buffer, length, and destination address/port. `gcoap_req_send()` also includes the handler for when response received. |
+| `coap_build_hdr()`<br>`coap_put_option_url()` | `coap_make_request()` | Callback must execute `gcoap_request()` if no payload, or `gcoap_req_init()` if a payload will follow. |
+| N/A <br>Does not support request payload. | `coap_build()` | `gcoap_req_done()` after writing the payload |
+| `sock_udp_send()` | `send_to()` | `gcoap_req_send()`<br>The send function for all three libraries requires buffer, length, and destination address/port. `gcoap_req_send()` also includes the handler callback for when response received. |
 
 ## Incoming Response
 
 | nanocoap  | yacoap | Notes and gcoap |
 | ------------- | ------------- | ---------- |
 | `coap_parse()` | `coap_parse()` | `coap_parse()` |
-| N/A <br>Does not support generic response handling. | `coap_handle_response()` <br>Executes callback in coap_resource_t. Expects only a single outstanding request. | gcoap finds the memo for the request, with `_find_req_memo()`. <br>gcoap then executes the callback passed in to `gcoap_req_send()`. |
+| N/A <br>Does not support generic response handling. | `coap_handle_response()` <br>Executes callback in coap_resource_t. Expects only a single outstanding request. | gcoap finds the memo for the request, with `_find_req_memo()`. <br>gcoap then executes the callback handle passed in to `gcoap_req_send()`. |
