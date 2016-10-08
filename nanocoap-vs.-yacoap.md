@@ -16,7 +16,7 @@ We would like to support both nanocoap and yacoap within gcoap. It turns out tha
 | ------------- | ------------- | ---------- |
 | `coap_build_hdr()`<br>`coap_put_option_url()` | `coap_make_request()` | Callback must execute `gcoap_req_format()` and optionally `gcoap_req_content()` for a payload. |
 | N/A <br>Does not support request payload. | `coap_build()` | `gcoap_req_finish()` |
-| `sock_udp_send()` | `send_to()` | `gcoap_req_send()`, whose parameters includes the handler when response received. |
+| `sock_udp_send()` | `send_to()` | `gcoap_req_send()`<br>All three functions require buffer, length, and destination address/port. `gcoap_req_send()` also includes the handler for when response received. |
 
 ## Incoming Response
 
