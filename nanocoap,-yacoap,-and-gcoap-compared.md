@@ -1,7 +1,7 @@
-The table below shows the functions used by nanocoap, yacoap, and gcoap to handle requests and responses. gcoap uses common functionality defined by nanocoap. gcoap also adds some features not found in nanocoap or yacoap:
+The table below shows the functions used by nanocoap, yacoap, and gcoap to handle requests and responses. gcoap uses common functionality defined by nanocoap. gcoap also adds some features not found in nanocoap:
 
-1. Allows an external application to register handlers for an array of incoming request paths.
-2. Supports a non-blocking timeout for a non-confirmable request.
+1. Allows an external application to register handlers with the server for an array of incoming request paths.
+2. Supports a defined number of simultaneous outstanding requests for a server.
 
 ## Incoming Request
 
