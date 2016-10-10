@@ -7,4 +7,4 @@
 ## [[gcoap]]
  * [[Status|gcoap-Status]]
  * [[nanocoap|nanocoap-Notes]]
- * [[nanocoap vs. yacoap|nanocoap-vs.-yacoap]]
+ * [[nanocoap, yacoap, and gcoap compared|nanocoap,-yacoap,-and-gcoap-compared]]
