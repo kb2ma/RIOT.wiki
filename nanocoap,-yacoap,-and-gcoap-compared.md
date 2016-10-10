@@ -4,7 +4,8 @@ gcoap uses common functionality defined by nanocoap. gcoap also provides a 'sing
 
 1. Allows an external module/application to register handlers with the server for an array of incoming request paths.
 2. Supports simultaneous outstanding requests for a single server.
-3. Uses a single listening port, which supports RFC 6282 UDP port compression.
+3. Runs in a dedicated thread and supports non-blocking timeout handling for a request.
+4. Uses a single listening port, which supports RFC 6282 UDP port compression.
 
 ## Incoming Request
 
