@@ -1,1 +1,1 @@
-Welcome to the kb2ma RIOT wiki!
+This wiki includes pages specific to the work I am doing with RIOT. See the menu on the right.
