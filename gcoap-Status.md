@@ -7,6 +7,8 @@ gcoap provides a 'single server' approach:
 3. Runs in a dedicated thread and supports non-blocking timeout handling for a request.
 4. Uses a single listening port, which supports RFC 6282 UDP port compression.
 
+gcoap also provides a timeout for a client request, which allows a kind of confirmable messaging without specifically supporting the CON message type yet.
+
 See [Issues](https://github.com/kb2ma/RIOT/issues) for open tasks.
 
 ## Major Features ToDo
