@@ -1,1 +1,1 @@
-This wiki includes pages specific to the work I am doing with RIOT. See the menu on the right.
+This wiki includes pages specific to the work I am doing with RIOT. See the contents in the sidebar.
