@@ -2,7 +2,7 @@ As of 2016-09-04, refactored gcoap to use Kaspar Schleiser's nanocoap for base C
 
 gcoap provides a 'single server' approach:
 
-1. Allows an external module/application to register handlers with the server for an array of incoming request paths.
+1. Allows an external module/application to register handlers for an array of incoming request paths.
 2. Supports simultaneous outstanding requests for a single server.
 3. Runs in a dedicated thread and supports non-blocking timeout handling for a request.
 4. Uses a single listening port, which supports RFC 6282 UDP port compression.
