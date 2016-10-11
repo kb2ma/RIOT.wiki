@@ -10,7 +10,6 @@ gcoap provides a 'single server' approach:
 See [Issues](https://github.com/kb2ma/RIOT/issues) for open tasks.
 
 ## Major Features ToDo
-1. Client operation -- in progress
 1. Observe protocol (RFC 7641)
 1. Block protocol (RFC 7959)
 1. Confirmable messaging -- message type CON/ACK
