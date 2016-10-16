@@ -2,7 +2,7 @@ I am using Kaspar Schleiser's [nanocoap](https://github.com/kaspar030/sock/tree/
 
 Removed dependency on posix_sockets. Requires:
 * Don't use arpa/inet.h header. Use sys/types.h for ssize_t defintion.
-* Use HTONS from byteorder.h rather then htons(). Must cast to non-fixed 'unsigned' type?
+* Use HTONS from byteorder.h rather then htons().
 
 Added many #defines for CoAP codes. Move all such defines here? There also are a few values with different names in nanocoap vs. gcoap.
 
