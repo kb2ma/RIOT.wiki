@@ -9,6 +9,8 @@ gcoap provides a 'single server' approach:
 
 gcoap also provides a timeout for a client request, which allows a kind of confirmable messaging without specifically supporting the CON message type yet.
 
+See current [issues](https://github.com/kb2ma/RIOT/issues).
+
 ## Major Features ToDo
 1. Observe protocol (RFC 7641)
 1. Block protocol (RFC 7959)
