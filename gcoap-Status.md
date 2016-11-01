@@ -1,4 +1,4 @@
-As of 2016-09-04, refactored gcoap to use Kaspar Schleiser's nanocoap for base CoAP structs and functionality. Kaspar's focus has been a minimal implementation of CoAP that uses sockets for network communication. In contrast, gcoap uses RIOT's GNRC networking stack. See the [WIP pull request](https://github.com/RIOT-OS/RIOT/pull/5598) for more.
+gcoap is a CoAP implementation for RIOT's GNRC networking stack. It uses Kaspar Schleiser's nanocoap for base CoAP structs and functionality. gcoap was [merged](https://github.com/RIOT-OS/RIOT/commit/5084d8c5ecfe4684abf8fe3fcd831cbeeb495724) for RIOT's 2016.10 release.
 
 gcoap provides a 'single server' approach:
 
