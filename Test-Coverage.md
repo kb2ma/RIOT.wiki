@@ -1,3 +1,5 @@
+Documenting current tests, and defining new ones to support Issue #7 to increase coverage.
+
 # Client Request
 
 | Function | Test | Notes |
