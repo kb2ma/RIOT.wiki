@@ -1,4 +1,4 @@
-Documenting current tests, and defining new ones to support Issue #7 to increase coverage.
+Documenting current tests, and defining new ones to support Issue [#20](https://github.com/kb2ma/RIOT/issues/20) to increase coverage.
 
 # Client Request
 
