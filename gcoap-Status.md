@@ -5,7 +5,7 @@ gcoap provides a 'single CoAP messaging hub' approach:
 1. Allows an external module/application to register handlers for an array of incoming request paths.
 2. Supports waiting for a response to multiple outstanding requests.
 3. Runs in a dedicated thread and supports non-blocking timeout handling for a request.
-4. Uses a single listening port, which supports RFC 6282 UDP port compression.
+4. In effect, provides a single listening port, which supports RFC 6282 UDP port compression.
 
 gcoap's timeout capability for a client request allows a kind of confirmable messaging without specifically supporting the CON message type yet.
 
