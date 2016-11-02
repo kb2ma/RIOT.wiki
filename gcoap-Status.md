@@ -7,7 +7,7 @@ gcoap provides a 'single CoAP messaging hub' approach:
 3. Runs in a dedicated thread and supports non-blocking timeout handling for a request.
 4. In effect, provides a single listening port, which supports RFC 6282 UDP port compression.
 
-gcoap's timeout capability for a client request allows a kind of confirmable messaging without specifically supporting the CON message type yet.
+gcoap's timeout capability for a client request provides for lightweight confirmable messaging without specifically supporting the CON message type yet.
 
 See current [issues](https://github.com/kb2ma/RIOT/issues).
 
