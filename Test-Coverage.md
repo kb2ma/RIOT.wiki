@@ -17,3 +17,6 @@ Documenting current tests, and defining new ones to support Issue [#20](https://
 | -------- | ---- | ----- |
 | `_coap_parse()` | `test_gcoap__client_get_resp()` | success |
 | `_receive()` |  | fail, response too big |
+
+# Server Request
+Add a test that sends to a non-standard port.
