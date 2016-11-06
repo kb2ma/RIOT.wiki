@@ -19,4 +19,6 @@ Documenting current tests, and defining new ones to support Issue [#20](https://
 | `_receive()` |  | fail, response too big |
 
 # Server Request
-Add a test that sends to a non-standard port.
+| Function | Test | Notes |
+| -------- | ---- | ----- |
+| `_coap_parse()` |  | fail on unhandled critical option (use Uri-Port) |
