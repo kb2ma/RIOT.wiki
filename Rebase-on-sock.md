@@ -1,4 +1,4 @@
-This page describes the steps and changes to transform gcoap from a basis on the GNRC stack to the sock API.
+This page describes the steps and changes to transform gcoap from a basis on the GNRC stack to the sock API. See the [gcoap/sock branch](https://github.com/kb2ma/RIOT/tree/gcoap/sock).
 
 ## Structure 
 ### sys/net/application/coap
