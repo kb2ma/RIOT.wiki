@@ -6,7 +6,6 @@
 
 ## [[gcoap]]
  * [[Status|gcoap-Status]]
- * [[Rebase on sock|Rebase-on-Sock]]
  * [[Structure|gcoap-Structure]]
  * [[Test Cases|Test-Cases]]
  * [[Test Coverage|Test-Coverage]]
