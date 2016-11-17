@@ -5,15 +5,15 @@ gcoap provides two features beyond the base nanocoap implementation: a single Co
 
 ### Single CoAP messaging hub:
 
-1. Allows an external module/application to register handlers for an array of incoming request paths.
-2. Supports waiting for a response to multiple outstanding requests.
-3. Runs in a dedicated thread and supports non-blocking timeout handling for a request.
+1. For server use, allows an external module/application to register handlers for an array of incoming request paths.
+2. For client use, supports waiting for a response to multiple outstanding requests.
+3. Runs in a dedicated thread and supports non-blocking timeout handling for a request. A single instance handles both server and client use.
 4. In effect, provides a single listening port, which supports RFC 6282 UDP port compression.
 
-In other words, gcoap provides a single, reusable access point for CoAP messaging. In contrast, nanocoap expects a single server per application. All resource callbacks must be specified within nanocoap.
+In other words, gcoap provides a single, reusable access point for CoAP messaging. On the server side, I was inspired by the Python microframeworks like Bottle or Flask. gcoap provides gcoap_register_listener() for an application to register resources. In contrast, as a server nanocoap appears to be designed for a server per application. All resource callbacks must be specified within a single const array in the nanocoap_server example in RIOT. On the client side, gcoap tracks a configurable number of open requests in an array. In contrast, nanocoap is focused on handling one request at a time in the nanocoap_get() function in nanocoap_sock.c.
 
 ### High-level API
-Server operation requires a list of resource paths with callbacks for writing the response. Client operation uses a function to send a request, with a callback for reading the server response. Generation of request/response data requires from one to three well-defined steps, depending on inclusion of a payload.
+See the 
 
 gcoap's timeout capability for a client request provides for lightweight confirmable messaging without specifically supporting the CON message type yet.
 
