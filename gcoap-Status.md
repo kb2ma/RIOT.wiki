@@ -12,6 +12,8 @@ In general, gcoap provides a higher-level interface to CoAP than nanocoap. The m
 
 In other words, gcoap provides a single, reusable access point for CoAP messaging. On the server side, I was inspired by the Python microframeworks like Bottle or Flask. gcoap provides gcoap_register_listener() for an application to register resources. In contrast, as a server nanocoap appears to be designed for a server per application. All resource callbacks must be specified within a single const array in the nanocoap_server example in RIOT. On the client side, gcoap tracks a configurable number of open requests in an array. In contrast, nanocoap is focused on handling one request at a time in the nanocoap_get() function in nanocoap_sock.c.
 
+gcoap's timeout capability for a client request provides for lightweight confirmable messaging without specifically supporting the CON message type yet. nanocoap already provides CON messaging.
+
 ### Simple high-level API
 * A simple, no-payload request/response is a single function call.
 * A payload-based request/response includes an ...init(), write the payload, and ...finish().
@@ -20,11 +22,9 @@ In other words, gcoap provides a single, reusable access point for CoAP messagin
 
 The contrast between gcoap and nanocoap APIs is not that great. However, gcoap is well-documented in the RIOT Modules>Networking>CoAP source documentation. nanocoap recently added a coap_reply_simple(), which also writes the content format option.
 
-gcoap's timeout capability for a client request provides for lightweight confirmable messaging without specifically supporting the CON message type yet.
-
-See current [issues](https://github.com/kb2ma/RIOT/issues).
-
 ## Major Features ToDo
 1. Observe protocol (RFC 7641)
 1. Block protocol (RFC 7959)
 1. Confirmable messaging -- message type CON/ACK
+
+Also see current [issues](https://github.com/kb2ma/RIOT/issues).
