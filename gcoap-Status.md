@@ -1,7 +1,7 @@
 gcoap is a CoAP implementation for RIOT's GNRC networking stack. It uses Kaspar Schleiser's [nanocoap](https://github.com/kaspar030/sock/tree/master/nanocoap) for base CoAP structs and functionality. gcoap was [merged](https://github.com/RIOT-OS/RIOT/commit/5084d8c5ecfe4684abf8fe3fcd831cbeeb495724) for RIOT's 2016.10 release!
 
 ## Features
-gcoap provides two features beyond the base nanocoap implementation: a single CoAP messaging hub and a somewhat higher level API.
+In general, gcoap provides a higher-level interface to CoAP than nanocoap. The main differences are gcoap's single CoAP messaging hub approach and also a consistent, well-documented API for client requests and server responses.
 
 ### Single CoAP messaging hub:
 
@@ -16,7 +16,7 @@ In other words, gcoap provides a single, reusable access point for CoAP messagin
 * A simple, no-payload request/response is a single function call.
 * A payload-based request/response includes an ...init(), write the payload, and ...finish().
 * Consistent API between request and response.
-* User is never expected to write a CoAP option.
+* User is never expected to write a CoAP option, at the cost of an extra memmove().
 
 The contrast between gcoap and nanocoap APIs is not that great. However, gcoap is well-documented in the RIOT Modules>Networking>CoAP source documentation. nanocoap recently added a coap_reply_simple(), which also writes the content format option.
 
