@@ -16,6 +16,7 @@ We would like to know if the incoming buffer is a request, so we can provide a 4
 `coap get fe80::f8a3:c9ff:fe7c:6c3f 5683 /toobig`
 
 With DEBUG enabled, expect CLI to show:
+
 > gcoap_cli: sending msg ID 59138, 13 bytes
 > gcoap: udp recv failure: -4
 > gcoap: udp recv failure: -105
