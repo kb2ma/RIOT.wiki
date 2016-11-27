@@ -17,8 +17,8 @@ We would like to know if the incoming buffer is a request, so we can provide a 4
 
 With DEBUG enabled, expect CLI to show:
 
-> gcoap_cli: sending msg ID 59138, 13 bytes
-> gcoap: udp recv failure: -4
+> gcoap_cli: sending msg ID 59138, 13 bytes<br>
+> gcoap: udp recv failure: -4<br>
 > gcoap: udp recv failure: -105
 
 The first failure is actually due to the interrupt message gcoap sends internally to bump the sock out of receive mode with no timeout. The second failure (-105) is the expected -ENOBUFS. As with item 2) above, we could print a friendlier message to the CLI without being in DEBUG mode, if we could read the incoming buffer.
