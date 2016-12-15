@@ -7,8 +7,8 @@ Documenting current tests, and defining new ones to support Issue [#20](https://
 | `gcoap_req_init()` | | |
 | `gcoap_req_finish()` | | |
 | `gcoap_request()` | `test_gcoap__client_get_req()` | success, no payload |
-| `gcoap_req_send()` | `test_gcoap__client_get_req()` | success |
-| `gcoap_req_send()` |  | fail, open requests full |
+| `gcoap_req_send2()` | `test_gcoap__client_get_req()` | success |
+| `gcoap_req_send2()` |  | fail, open requests full |
 
 Must recompile to test token lengths (GCOAP_TOKENLEN). Test token lengths 0 and 8.
 
