@@ -15,7 +15,6 @@ Must recompile to test token lengths (GCOAP_TOKENLEN). Test token lengths 0 and 
 | Function | Test | Notes |
 | -------- | ---- | ----- |
 | `_coap_parse()` | `test_gcoap__client_get_resp()` | success |
-| `_receive()` |  | fail, response too big |
 
 # Server Request
 | Function | Test | Notes |
