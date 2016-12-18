@@ -9,7 +9,7 @@ Documenting current tests, and defining new ones to support Issue [#20](https://
 | `gcoap_request()` | `test_gcoap__client_get_req()` | success, no payload |
 | `gcoap_req_send2()` | `test_gcoap__client_get_req()` | success |
 
-Must recompile to test token lengths (GCOAP_TOKENLEN). Test token lengths 0 and 8.
+Must recompile to test min and max token lengths (GCOAP_TOKENLEN, 0 and 8).
 
 # Client Response
 | Function | Test | Notes |
