@@ -19,3 +19,4 @@ Server tests are implemented in `libcoap2riot.py`.
 | ---- | ----- |
 | `repeat-get` | Repeatedly receives a GET request from the libcoap client. Can be combined with the `repeat-get` client test to exercise gcoap. |
 | `toobig` | Receives a POST request that is too big for the gcoap input buffer. This test succeeds when gcoap times out. We prefer the ability to read such a request so we can send a 4.13 response (Request entity too large). See [Issue #26](https://github.com/kb2ma/RIOT/issues/26). |
+| `nopath` | Receives a GET request for `/bogus`, which the server does understand. Returns a 4.04 response. |
