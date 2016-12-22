@@ -14,7 +14,7 @@ Client tests are implemented in `riot2gcoaptest.py`. See the file comment for ho
 | `toomany` | Sends requests to fill the buffer of open requests, to assure overflow is handled gracefully. |
 
 # Server Tests
-Server tests are implemented in `libcoap2riot.py`.
+Server tests are implemented in `libcoap2riot.py`. Start a RIOT command line, and point the test to it.
 
 | Test | Notes |
 | ---- | ----- |
