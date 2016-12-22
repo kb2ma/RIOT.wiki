@@ -2,8 +2,12 @@ Unit tests are straightforward success cases. Much of the functionality occurs i
 
 # Running the tests
 
-> $ cd tests/unittests
-> $ OUTPUT="TEXT" make tests-gcoap
-> # Try min/max token lengths
-> $ OUTPUT="TEXT" CFLAGS="-DGCOAP_TOKENLEN=0" make tests-gcoap
-> $ OUTPUT="TEXT" CFLAGS="-DGCOAP_TOKENLEN=8" make tests-gcoap
+`$ cd tests/unittests
+
+`$ OUTPUT="TEXT" make tests-gcoap`
+
+`# Try min/max token lengths`
+
+`$ OUTPUT="TEXT" CFLAGS="-DGCOAP_TOKENLEN=0" make tests-gcoap`
+
+`$ OUTPUT="TEXT" CFLAGS="-DGCOAP_TOKENLEN=8" make tests-gcoap`
