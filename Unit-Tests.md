@@ -2,7 +2,7 @@ Unit tests are straightforward success cases. Much of the functionality occurs i
 
 # Running the tests
 
-`$ cd tests/unittests
+`$ cd tests/unittests`
 
 `$ OUTPUT="TEXT" make tests-gcoap`
 
