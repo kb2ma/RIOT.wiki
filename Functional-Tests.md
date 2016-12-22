@@ -1,7 +1,8 @@
-Functional tests for gcoap are implemented in the [gcoap-test](https://github.com/kb2ma/gcoap-test) repository. The test infrastructure is based on two main components:
+Functional tests for gcoap are implemented in the [gcoap-test](https://github.com/kb2ma/gcoap-test) repository. The test infrastructure is based on three main components:
 
 1. gcoaptest server -- a server implemented with our [SOS CoAP](https://github.com/kb2ma/soscoap) Python library, customized for testing gcoap.
-2. Scripts to perform the tests, based on [Pexpect](https://github.com/pexpect/pexpect).
+2. libcoap client -- a client implemented with the [libcoap](https://libcoap.net/) client example.
+3. Scripts to perform the tests, based on [Pexpect](https://github.com/pexpect/pexpect).
 
 # Client Tests
 Client tests are implemented in `riot2gcoaptest.py`. See the file comment for how to run the tests.
