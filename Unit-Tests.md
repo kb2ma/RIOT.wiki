@@ -1,13 +1,20 @@
-Unit tests are straightforward success cases. Much of the functionality occurs in static functions, and is difficult to test externally. Test cases include sending a client writing a request and reading the server response, as well as a server reading a request and writing a response.
+Unit tests are straightforward success cases. Test cases include two scenarios:
+
+1. client writing a request and reading the server response
+2. a server reading a request and writing a response
+
+Unfortunately for this style of testing, much of the functionality occurs in static functions, and is difficult to test externally.
 
 # Running the tests
 
-`$ cd tests/unittests`
+```
+$ cd tests/unittests
+$ OUTPUT="TEXT" make tests-gcoap
+$ make term
 
-`$ OUTPUT="TEXT" make tests-gcoap`
-
-`# Try min/max token lengths`
-
-`$ OUTPUT="TEXT" CFLAGS="-DGCOAP_TOKENLEN=0" make tests-gcoap`
-
-`$ OUTPUT="TEXT" CFLAGS="-DGCOAP_TOKENLEN=8" make tests-gcoap`
+# Try min/max token lengths
+$ OUTPUT="TEXT" CFLAGS="-DGCOAP_TOKENLEN=0" make tests-gcoap
+$ make term
+$ OUTPUT="TEXT" CFLAGS="-DGCOAP_TOKENLEN=8" make tests-gcoap
+$ make term
+```
