@@ -1,6 +1,6 @@
 In general, gcoap provides a higher-level interface to CoAP than nanocoap. The main differences are gcoap's single CoAP messaging hub approach and also a consistent, well-documented API for client requests and server responses.
 
-## Single CoAP messaging hub:
+## Single CoAP messaging hub
 
 1. For server use, allows an external module/application to register handlers for an array of incoming request paths.
 2. For client use, supports waiting for a response to multiple outstanding requests.
