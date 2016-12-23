@@ -6,6 +6,7 @@
 
 ## [[gcoap]]
  * [[Status|gcoap-Status]]
+ * [[Features|gcoap-Features]]
  * [[Structure|gcoap-Structure]]
  * [[Functional Tests|Functional-Tests]]
  * [[Unit Tests|Unit-Tests]]
