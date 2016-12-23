@@ -2,6 +2,8 @@ gcoap is a CoAP implementation for RIOT. It uses [nanocoap](https://github.com/k
 
 As of Dec 2016, gcoap has been refactored to use the RIOT sock API for messaging. Originally, gcoap used the GNRC stack. PR [#6117](https://github.com/RIOT-OS/RIOT/pull/6117) for the refactoring is awaiting review.
 
+Also, recently improved test coverage with [functional tests](https://github.com/kb2ma/RIOT/wiki/Functional-Tests). This work exposed an error in the gcoap client implementation, and pending PR [#6243](https://github.com/RIOT-OS/RIOT/pull/6243) fixes that problem.
+
 ## Features
 In general, gcoap provides a higher-level interface to CoAP than nanocoap. The main differences are gcoap's single CoAP messaging hub approach and also a consistent, well-documented API for client requests and server responses.
 
