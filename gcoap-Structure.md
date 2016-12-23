@@ -1,18 +1,14 @@
 # Files
-The sections below show gcoap's file structure.
+The sections below show gcoap's file structure within RIOT.
 
-## gcoap
-gcoap is a CoAP implementation, which is an application layer protocol.
+## examples/gcoap
+Includes a command line, and both server and client functionality
 
-### examples
+## sys/net/application_layer/coap
+Includes main implementation file.
 
-### sys/net/gnrc/application/coap
+## sys/include/net
+Includes the main header file, gcoap.h.
 
-### sys/include/net/gnrc
-
-## nanocoap
-gcoap depends on nanocoap for core CoAP functionality, especially parsing a PDU.
-
-### /sys/include/net
-
-### /sys/net/application_layer/coap
+## pkg/nanocoap
+gcoap depends on nanocoap for core CoAP functionality, especially parsing a PDU. nanocoap is maintained by a RIOT maintainer, but is hosted [externally](https://github.com/kaspar030/sock).
