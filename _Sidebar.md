@@ -1,9 +1,5 @@
 ## [[Home]]
 
-## [[General]]
-
- * [[Branches]]
-
 ## [[gcoap]]
  * [[Status|gcoap-Status]]
  * [[Features|gcoap-Features]]
