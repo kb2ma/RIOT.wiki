@@ -1,6 +1,6 @@
 ## [[Home]]
 
-## [[gcoap]]
+## gcoap
  * [[Status|gcoap-Status]]
  * [[Features|gcoap-Features]]
  * [[Structure|gcoap-Structure]]
@@ -8,3 +8,6 @@
  * [[Unit Tests|Unit-Tests]]
  * [[nanocoap, yacoap, and gcoap Compared|nanocoap,-yacoap,-and-gcoap-compared]]
  * [[Archive|https://github.com/kb2ma/RIOT/wiki/gcoap-Archive]]
+
+## Branches
+ * [[Branches]]
