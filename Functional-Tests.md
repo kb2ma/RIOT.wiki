@@ -5,7 +5,7 @@ Functional tests for gcoap are implemented in the [gcoap-test](https://github.co
 3. Scripts to perform the tests, based on [Pexpect](https://github.com/pexpect/pexpect).
 
 # Client Tests
-Client tests are implemented in `riot2gcoaptest.py`. See the file comment for how to run the tests.
+Client tests are implemented in `riot2gcoaptest.py`. See the file comments for how to run the tests.
 
 | Test | Notes |
 | ---- | ----- |
@@ -14,7 +14,7 @@ Client tests are implemented in `riot2gcoaptest.py`. See the file comment for ho
 | `toomany` | Sends requests to fill the buffer of open requests, to assure overflow is handled gracefully. |
 
 # Server Tests
-Server tests are implemented in `libcoap2riot.py`. Start a RIOT command line, and point the test to it.
+Server tests are implemented in `libcoap2riot.py`. For the server, start the RIOT gcoap command line example. For the client, see the comments in the test file for how to run it.
 
 | Test | Notes |
 | ---- | ----- |
