@@ -1,7 +1,7 @@
 Functional tests for gcoap are implemented in the [gcoap-test](https://github.com/kb2ma/gcoap-test) repository. The tests run instances of a gcoap client and server in a controlled manner. The test infrastructure is based on three components:
 
-1. gcoaptest server -- a server implemented with our [SOS CoAP](https://github.com/kb2ma/soscoap) Python library, customized for testing gcoap.
-2. libcoap client -- a client implemented with the [libcoap](https://libcoap.net/) client example.
+1. gcoaptest server -- a server implemented with our [SOS CoAP](https://github.com/kb2ma/soscoap) Python library, that accepts requests from a gcoap client.
+2. libcoap client -- a client implemented with the [libcoap](https://libcoap.net/) client example that sends requests to a gcoap server.
 3. Scripts to perform the tests, based on [Pexpect](https://github.com/pexpect/pexpect).
 
 # Client Tests
