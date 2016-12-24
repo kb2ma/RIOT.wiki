@@ -1,9 +1,9 @@
 Unit tests are straightforward success cases. You'll find them in the `tests\unittests\tests-gcoap` directory in RIOT. Test cases include two scenarios:
 
 1. client writing a request and reading the server response
-2. a server reading a request and writing a response
+2. server reading a request and writing a response
 
-Unfortunately for this style of testing, much of the functionality occurs in static functions, and is difficult to test externally.
+Unfortunately for this style of testing, much of the functionality occurs in static functions, and is difficult to test externally. That's why we have [functional tests](https://github.com/kb2ma/RIOT/wiki/Functional-Tests).
 
 # Running the tests
 
