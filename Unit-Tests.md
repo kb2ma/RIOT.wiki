@@ -1,4 +1,4 @@
-Unit tests are straightforward success cases. You'll find them in the `tests\unittests\tests-gcoap` directory in RIOT. Test cases include two scenarios:
+Unit tests are straightforward success cases. You'll find them in the `tests/unittests/tests-gcoap` directory in RIOT. Test cases include two scenarios:
 
 1. client writing a request and reading the server response
 2. server reading a request and writing a response
