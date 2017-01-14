@@ -18,6 +18,6 @@ Server tests are implemented in `libcoap2riot.py`. For the server, start the RIO
 
 | Test | Notes |
 | ---- | ----- |
-| `repeat-get` | Repeatedly receives a GET request from the libcoap client. Can be combined with the `repeat-get` client test to exercise gcoap. |
+| `repeat-get` | Repeatedly receives a GET request from the libcoap client. Can be combined with the `repeat-get` client test to exercise gcoap. In other words, run the client test repeatedly (with the `-r` option) to provide a gcoap instance, which also is sending client requests. While that is running, run this server test repeatedly, too. |
 | `toobig` | Receives a POST request that is too big for the gcoap input buffer. This test succeeds when gcoap times out. We prefer the ability to read such a request so we can send a 4.13 response (Request entity too large). See [Issue #26](https://github.com/kb2ma/RIOT/issues/26). |
 | `nopath` | Receives a GET request for `/bogus`, which the server does not understand. Returns a 4.04 response. |
