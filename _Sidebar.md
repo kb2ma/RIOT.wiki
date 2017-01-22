@@ -1,7 +1,7 @@
 ## [[Home]]
 
 ## RIOT General
- * [[PR Checklist|riot-PR-Checklist]]
+ * [[PR Checklist|RIOT-PR-Checklist]]
 
 ## gcoap
  * [[Status|gcoap-Status]]
