@@ -13,5 +13,7 @@ Also, we recently improved test coverage with Pexpect-based [functional tests](h
 Also see current [issues](https://github.com/kb2ma/RIOT/issues).
 
 ## Milestones
-| Date | Description |
-| ---- | ----------- |
+| Release | Description |
+| ------- | ----------- |
+| 2016.10 | GNRC-based gcoap [merged]((https://github.com/RIOT-OS/RIOT/commit/5084d8c5ecfe4684abf8fe3fcd831cbeeb495724)) |
+| 2017.01 | Reimplementation on sock networking [merged]()
