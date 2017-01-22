@@ -11,3 +11,7 @@ Also, we recently improved test coverage with Pexpect-based [functional tests](h
 1. Security -- DTLS? OSCOAP?
 
 Also see current [issues](https://github.com/kb2ma/RIOT/issues).
+
+## Milestones
+| Date | Description |
+| ---- | ----------- |
