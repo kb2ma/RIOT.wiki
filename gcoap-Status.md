@@ -8,5 +8,6 @@ Also, we recently improved test coverage with Pexpect-based [functional tests](h
 1. Observe protocol (RFC 7641)
 1. Block protocol (RFC 7959)
 1. Confirmable messaging -- message type CON/ACK
+1. Security -- DTLS? OSCOAP?
 
 Also see current [issues](https://github.com/kb2ma/RIOT/issues).
