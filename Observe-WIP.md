@@ -13,4 +13,4 @@ For these tests, we assume the user is running over a TAP interface. So, set tha
 | Test | Notes |
 | ---- | ----- |
 | GET without Observe option | Verifies that basic request works. |
-| GET with Observe option | Same test, but ensure the observer endpoint and observe memo have been saved. |
+| GET with Observe option | Same test, but ensure the observer endpoint and observe memo have been saved. Need to add Observe option to response.  |
