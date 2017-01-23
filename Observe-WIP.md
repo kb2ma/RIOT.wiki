@@ -13,4 +13,4 @@ For these tests, we assume the user is running over a TAP interface. So, set tha
 | Test | Notes |
 | ---- | ----- |
 | GET without Observe option | Verifies that basic request works. |
-| GET with Observe option | Same test, but ensure the observer endpoint and observe memo have been saved.<br>Presently we verify by viewing DEBUG output in the CLI. Easy access to the count of these entities would be convenient. How about adding them to the `coap info` CLI command? Pexpect can then parse the output. |
+| GET with Observe option | Same test, but ensure the observer endpoint and observe memo have been saved. |
