@@ -6,7 +6,7 @@ A client MUST NOT register twice for the same resource. The server implementatio
 # Tests
 Presently tests are run manually, but we will add them to the functional tests implemented with Pexpect.
 ## Setup
-For this setup, we assume the user is running over a TAP interface. So, set that up first.
+For these tests, we assume the user is running over a TAP interface. So, set that up first.
 * Server: gcoap CLI; manually initialize the ``fe80::bbbb:2`` static address
 * Client: soscoap stats_reader example; see file comment to run it
 
