@@ -1,4 +1,4 @@
-This page includes important notes as we develop the Observe implementation.
+This page includes important notes as we develop the Observe implementation. Created PR [#6469](https://github.com/RIOT-OS/RIOT/pull/6469) for WIP development.
 
 # Registration
 A client MUST NOT register twice for the same resource. The server implementation should enforce this requirement.
