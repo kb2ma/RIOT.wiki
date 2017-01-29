@@ -1,5 +1,7 @@
 This page includes important notes as we develop the Observe implementation. Created PR [#6469](https://github.com/RIOT-OS/RIOT/pull/6469) for WIP development.
 
+To support this work, also added unit testing framework to nanocoap in PR [#11](https://github.com/kaspar030/sock/pull/11).
+
 # Registration
 A client MUST NOT register twice for the same resource. The server implementation should enforce this requirement.
 
