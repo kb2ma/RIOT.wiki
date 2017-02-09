@@ -11,10 +11,11 @@ Presently tests are run manually, but we will add them to the functional tests i
 For these tests, we assume the user is running over a TAP interface. So, set that up first.
 * Server: gcoap CLI; manually initialize the ``fe80::bbbb:2`` static address
 * Client: soscoap stats_reader example; see file comment to run it
+* Remote Server: libcoap example server; receives gcoap CLI requests used to generate Observe notifications
 
 | Test | Notes |
 | ---- | ----- |
 | GET without Observe option | Verifies that basic request works. |
-| GET with Observe option | Same test, but ensure the observer endpoint and observe memo have been saved. Ensure Observe value added to response.  |
+| GET with Observe option | Same test, but ensure the observer endpoint and observe memo have been saved. Ensure Observe value added to response. <br/>Then, send a `/cli/stats` request from the gcoap CLI to the remote server. Server sends Observe notification to client. <br/>Possibly send a second `/cli/stats` request within 128 sec. to ensure the Observe value in the notification has a greater serial number. |
 | Too many memos | Try adding more observe registrations than specified by GCOAP_OBS_REGISTRATIONS_MAX. Reduce this value to 1 for simplicity. If successful, the response will not include an Observe option. |
 | Too many observers | Try adding registrations from more endpoints than specified by GCOAP_OBS_CLIENT_MAX. Reduce this value to 1 for simplicity. If successful, the response will not include an Observe option. |
