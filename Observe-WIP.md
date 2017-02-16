@@ -23,8 +23,8 @@ For these tests, we assume the user is running over a TAP interface. So, set tha
 
 ### Get with Observe option test
 
-| Step | Description |
-| ---- | ----------- |
+| Action | Outcome |
+| ------ | ------- |
 | Remote client POSTs /reg to client, which triggers client to send GET for /cli/stats with Observe register option to server. | Verify Observe option added to server response. |
 | Send a `/cli/stats` GET request from the server CLI to the remote server, which updates the count of messages sent. | Verify server also sends Observe notification to client. |
 | Send a second `/cli/stats` GET request within 128 sec. to remote server | Verify the Observe value in the notification has a greater serial number. |
