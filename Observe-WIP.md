@@ -25,10 +25,12 @@ For these tests, we assume the user is running over a TAP interface. So, set tha
 
 | Step | Description |
 | ---- | ----------- |
-| Remote client POSTs /reg to client, which triggers client to send GET for /cli/stats with Observe register option. | Verify that observer endpoint and observe memo have been saved. Verify Observe value added to response. |
+| Remote client POSTs /reg to client, which triggers client to send GET for /cli/stats with Observe register option. | Verify that observer endpoint and observe memo have been saved. Verify Observe option added to response. |
 | Send a `/cli/stats` GET request from the server CLI to the remote server, which updates the count of messages sent. | Verify server also sends Observe notification to client. |
 | Send a second `/cli/stats` GET request within 128 sec. to remote server | Verify the Observe value in the notification has a greater serial number. |
-| Remote client POSTs /dereg to client, which triggers client to send GET for /cli/stats with Observe deregister option. | Verify Observe value _not_ added to response. |
+| Remote client POSTs /dereg to client, which triggers client to send GET for /cli/stats with Observe deregister option. | Verify Observe option _not_ added to response. |
 | Send a `/cli/stats` GET request from the server CLI to the remote server, which updates the count of messages sent. | Verify server does not send Observe notification to client. |
 
 Also run this test with GCOAP_OBS_TICK_EXPONENT values of 16 and 24, for example:<br>`$ CFLAGS="-DGCOAP_OBS_TICK_EXPONENT=16" make && make term`
+
+Verify Observe option values are in the expected range -- 2 bytes for exponent 16, and 1 byte for exponent 24.
