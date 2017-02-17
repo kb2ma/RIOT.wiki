@@ -33,4 +33,4 @@ For these tests, we assume the user is running over a TAP interface. So, set tha
 
 Also run this test with GCOAP_OBS_TICK_EXPONENT values of 16 and 24, for example:<br>`$ CFLAGS="-DGCOAP_OBS_TICK_EXPONENT=16" make && make term`
 
-Verify Observe option values are in the expected range -- 2 bytes for exponent 16, and 1 byte for exponent 24.
+Verify Observe option values are in the expected range -- 2 bytes max for exponent 16, and 1 byte for exponent 24.
