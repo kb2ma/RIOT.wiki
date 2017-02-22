@@ -31,6 +31,4 @@ For these tests, we assume the user is running over a TAP interface. So, set tha
 | Remote client POSTs /dereg to client, which triggers client to send GET for /cli/stats with Observe deregister option to server. | Verify Observe option _not_ added to server response. |
 | Send a `/cli/stats` GET request from the server CLI to the remote server, which updates the count of messages sent. | Verify server does not send Observe notification to client. |
 
-Also run this test with GCOAP_OBS_TICK_EXPONENT values of 16 and 24, for example:<br>`$ CFLAGS="-DGCOAP_OBS_TICK_EXPONENT=16" make && make term`
-
-Verify Observe option values are in the expected range -- 2 bytes max for exponent 16, and 1 byte for exponent 24.
+Also run this test with GCOAP_OBS_VALUE_WIDTH values of 2 and 1, and verify Observe notification option values are the expected width in bytes. For example:<br>`$ CFLAGS="-DGCOAP_OBS_VALUE_WIDTH=2" make && make term`
