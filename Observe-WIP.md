@@ -19,7 +19,7 @@ For these tests, we assume the user is running over a TAP interface. So, set tha
 | GET without Observe option | Verify that basic request works. |
 | GET with Observe option | See details below. |
 | Too many memos | Try adding more observe registrations than specified by GCOAP_OBS_REGISTRATIONS_MAX. Reduce this value to 1 for simplicity. If successful, the response will not include an Observe option. |
-| Too many observers | Try adding registrations from more endpoints (address and/or port) than specified by GCOAP_OBS_CLIENT_MAX. Reduce this value to 1 for simplicity. If successful, the response will not include an Observe option. |
+| Too many observers | Try adding registrations from more endpoints (address and/or port) than specified by GCOAP_OBS_CLIENTS_MAX. Reduce this value to 1 for simplicity. If successful, the response will not include an Observe option. |
 
 ### Get with Observe option test
 
