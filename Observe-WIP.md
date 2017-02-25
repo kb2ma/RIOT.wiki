@@ -18,8 +18,8 @@ For these tests, we assume the user is running over a TAP interface. So, set tha
 | ---- | ----- |
 | GET without Observe option | Verify that basic request works. |
 | GET with Observe option | See details below. |
-| Too many memos | Try adding more observe registrations than specified by GCOAP_OBS_REGISTRATIONS_MAX. Reduce this value to 1 for simplicity. If successful, the response will not include an Observe option. |
-| Too many observers | Try adding registrations from more endpoints (address and/or port) than specified by GCOAP_OBS_CLIENTS_MAX. Reduce this value to 1 for simplicity. If successful, the response will not include an Observe option. |
+| Too many memos | Try adding more observe registrations than storage allows. Reduce the maximum to 1 for simplicity. If successful, the response will not include an Observe option. Compile with:<br>`$ CFLAGS="-GCOAP_OBS_REGISTRATIONS_MAX=1" make` |
+| Too many observers | Try adding registrations from more endpoints (address and/or port) than storage allows. Reduce the maximum to 1 for simplicity. If successful, the response will not include an Observe option. Compile with:<br>`$ CFLAGS="-GCOAP_OBS_CLIENTS_MAX=1" make` |
 
 ### Get with Observe option test
 
@@ -31,4 +31,4 @@ For these tests, we assume the user is running over a TAP interface. So, set tha
 | Remote client POSTs /dereg to client, which triggers client to send GET for /cli/stats with Observe deregister option to server. | Verify Observe option _not_ added to server response. |
 | Send a `/cli/stats` GET request from the server CLI to the remote server, which updates the count of messages sent. | Verify server does not send Observe notification to client. |
 
-Also run this test with GCOAP_OBS_VALUE_WIDTH values of 2 and 1, and verify Observe notification option values are the expected width in bytes. For example:<br>`$ CFLAGS="-DGCOAP_OBS_VALUE_WIDTH=2" make && make term`
+Also run this test with GCOAP_OBS_VALUE_WIDTH values of 2 and 1, and verify Observe notification option values are the expected width in bytes. Compile with:<br>`$ CFLAGS="-DGCOAP_OBS_VALUE_WIDTH=2" make`
