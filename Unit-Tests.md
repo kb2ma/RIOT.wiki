@@ -5,6 +5,8 @@ Unit tests are straightforward success cases. You'll find them in the `tests/uni
 
 Unfortunately for this style of testing, much of the functionality occurs in static functions, and is difficult to test externally. That's why we have [functional tests](https://github.com/kb2ma/RIOT/wiki/Functional-Tests).
 
+Also added a unit testing framework to nanocoap in sock repository PR [#11](https://github.com/kaspar030/sock/pull/11).
+
 # Running the tests
 
 ```
