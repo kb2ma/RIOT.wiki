@@ -5,8 +5,6 @@ These tests exercise an Observe server. The test infrastructure is based on four
 * Remote Client: libcoap example client; sends commands to soscoap stats_reader. For example, commands the reader to deregister. Use of a CoAP client is just a convenience for now to send the commands; CoAP isn't necessary to send the commands. Even better would be to add a CLI to the stats_reader client to send commands. 
 * Remote Server: libcoap example server; receives gcoap CLI requests, which generate Observe notifications. This client doesn't doesn't do anything with the requests. It just receives them so the gcoap server can generate Observe notifications.
 
-Also added a unit testing framework to nanocoap in sock repository PR [#11](https://github.com/kaspar030/sock/pull/11).
-
 | Test | Notes |
 | ---- | ----- |
 | GET without Observe option | Verify that basic request works. |
