@@ -17,9 +17,9 @@ For these tests, we assume the user is running over a TAP interface. So, set tha
 | Test | Notes |
 | ---- | ----- |
 | GET without Observe option | Verify that basic request works. |
-| GET with Observe option | See details below. |
-| Too many memos | Try adding more observe registrations than storage allows. Reduce the maximum to 1 for simplicity. If successful, the response will not include an Observe option. Compile with:<br>`$ CFLAGS="-DGCOAP_OBS_REGISTRATIONS_MAX=1" make` |
-| Too many observers | Try adding registrations from more endpoints (address and/or port) than storage allows. Reduce the maximum to 1 for simplicity. If successful, the response will not include an Observe option. Compile with:<br>`$ CFLAGS="-DGCOAP_OBS_CLIENTS_MAX=1" make` |
+| observe | See details below. |
+| toomanymemos | Try adding more observe registrations than storage allows. Reduce the maximum to 1 for simplicity. If successful, the response will not include an Observe option. Compile with:<br>`$ CFLAGS="-DGCOAP_OBS_REGISTRATIONS_MAX=1" make` |
+| toomanyobs | Try adding registrations from more endpoints (address and/or port) than storage allows. Reduce the maximum to 1 for simplicity. If successful, the response will not include an Observe option. Compile with:<br>`$ CFLAGS="-DGCOAP_OBS_CLIENTS_MAX=1" make` |
 
 ### Get with Observe option test
 
