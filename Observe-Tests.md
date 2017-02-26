@@ -1,18 +1,11 @@
-This page includes important notes as we develop the Observe implementation. Created PR [#6469](https://github.com/RIOT-OS/RIOT/pull/6469) for WIP development.
+These tests exercise an Observe server. The test infrastructure is based on four components:
 
-To support this work, also added unit testing framework to nanocoap in sock repository PR [#11](https://github.com/kaspar030/sock/pull/11).
-
-# Registration
-A client MUST NOT register twice for the same resource. The server implementation should enforce this requirement.
-
-# Tests
-Presently tests are run manually, but we will add them to the functional tests implemented with Pexpect.
-## Setup
-For these tests, we assume the user is running over a TAP interface. So, set that up first.
 * Server: gcoap CLI; manually initialize the ``fe80::bbbb:2`` static address
 * Client: gcoaptest observer example; see file comment to run it
 * Remote Client: libcoap example client; sends commands to soscoap stats_reader. For example, commands the reader to deregister. Use of a CoAP client is just a convenience for now to send the commands; CoAP isn't necessary to send the commands. Even better would be to add a CLI to the stats_reader client to send commands. 
 * Remote Server: libcoap example server; receives gcoap CLI requests, which generate Observe notifications. This client doesn't doesn't do anything with the requests. It just receives them so the gcoap server can generate Observe notifications.
+
+Also added a unit testing framework to nanocoap in sock repository PR [#11](https://github.com/kaspar030/sock/pull/11).
 
 | Test | Notes |
 | ---- | ----- |
