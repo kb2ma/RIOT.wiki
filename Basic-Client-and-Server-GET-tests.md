@@ -4,7 +4,7 @@ These tests use a simple GET request to exercise basic gcoap client and server f
 2. libcoap client -- a client implemented with the [libcoap](https://libcoap.net/) client example that sends requests to a gcoap server.
 
 # Client Tests
-Client tests are implemented in `riot2gcoaptest.py`. See the file comments for how to run the tests.
+Client tests are implemented in [`riot2gcoaptest.py`](https://github.com/kb2ma/gcoap-test/blob/master/expect/riot2gcoaptest.py). See the file comments for how to run the tests.
 
 | Test | Notes |
 | ---- | ----- |
@@ -13,7 +13,7 @@ Client tests are implemented in `riot2gcoaptest.py`. See the file comments for h
 | `toomany` | Sends requests to fill the buffer of open requests, to assure overflow is handled gracefully. |
 
 # Server Tests
-Server tests are implemented in `libcoap2riot.py`. For the server, start the RIOT gcoap command line example. For the client, see the comments in the test file for how to run it.
+Server tests are implemented in [`libcoap2riot.py`](https://github.com/kb2ma/gcoap-test/blob/master/expect/libcoap2riot.py). For the server, start the RIOT gcoap command line example. For the client, see the comments in the test file for how to run it.
 
 | Test | Notes |
 | ---- | ----- |
