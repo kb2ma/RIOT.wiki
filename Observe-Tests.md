@@ -1,7 +1,7 @@
 These tests exercise a gcoap Observe server. The test infrastructure is based on four components, which are all set up and run within the test scripts:
 
 1. Server: gcoap CLI
-2. Client: gcoaptest observer example
+2. Client: gcoaptest observer
 3. Remote Client: libcoap example client; sends commands to soscoap stats_reader. For example, commands the reader to deregister. Use of a CoAP client is just a convenience for now to send the commands; CoAP isn't necessary to send the commands. Even better would be to add a CLI to the observer client to send commands. 
 4. Remote Server: libcoap example server; receives gcoap CLI requests, which generate Observe notifications. This client doesn't doesn't do anything with the requests. It just receives them so the gcoap server can generate Observe notifications.
 
