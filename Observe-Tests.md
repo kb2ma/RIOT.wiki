@@ -23,4 +23,4 @@ Tests are implemented in `observe_test.py`. See the file comments for how to run
 | Remote client POSTs /dereg to client, which triggers client to send GET for /cli/stats with Observe deregister option to server. | Verify Observe option _not_ added to server response. |
 | Send a `/cli/stats` GET request from the server CLI to the remote server, which updates the count of messages sent. | Verify server does not send Observe notification to client. |
 
-Also run this test with GCOAP_OBS_VALUE_WIDTH values of 2 and 1, and verify Observe notification option values are the expected width in bytes. Compile with:<br>`$ CFLAGS="-DGCOAP_OBS_VALUE_WIDTH=2" make`
+Also run this test with GCOAP_OBS_VALUE_WIDTH values of 2 and 1, and verify Observe notification option values are the expected width in bytes. Compile gcoap with:<br>`$ CFLAGS="-DGCOAP_OBS_VALUE_WIDTH=2" make`
