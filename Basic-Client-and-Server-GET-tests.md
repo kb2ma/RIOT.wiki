@@ -1,8 +1,7 @@
-These tests use a simple GET request to exercise basic gcoap client and server functionality. The test infrastructure is based on three components:
+These tests use a simple GET request to exercise basic gcoap client and server functionality. The test infrastructure is based on two components:
 
 1. gcoaptest server -- a server implemented with our [SOS CoAP](https://github.com/kb2ma/soscoap) Python library that accepts requests from a gcoap client.
 2. libcoap client -- a client implemented with the [libcoap](https://libcoap.net/) client example that sends requests to a gcoap server.
-3. Scripts to perform the tests, based on [Pexpect](https://github.com/pexpect/pexpect).
 
 # Client Tests
 Client tests are implemented in `riot2gcoaptest.py`. See the file comments for how to run the tests.
