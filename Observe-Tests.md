@@ -1,4 +1,4 @@
-These tests exercise an Observe server. The test infrastructure is based on four components:
+These tests exercise a gcoap Observe server. The test infrastructure is based on four components:
 
 1. Server: gcoap CLI; manually initialize the ``fe80::bbbb:2`` static address
 2. Client: gcoaptest observer example; see file comment to run it
