@@ -1,5 +1,4 @@
-Functional tests for gcoap are implemented in the [gcoap-test](https://github.com/kb2ma/gcoap-test) repository. 
-
+Functional tests for gcoap are implemented in the [gcoap-test](https://github.com/kb2ma/gcoap-test) repository. Tests are scripted with [Pexpect](https://github.com/pexpect/pexpect).
 
 | Test | Description |
 | ---- | ----------- |
