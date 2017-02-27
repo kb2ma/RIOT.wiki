@@ -1,13 +1,14 @@
 These tests exercise an Observe server. The test infrastructure is based on four components:
 
-* Server: gcoap CLI; manually initialize the ``fe80::bbbb:2`` static address
-* Client: gcoaptest observer example; see file comment to run it
-* Remote Client: libcoap example client; sends commands to soscoap stats_reader. For example, commands the reader to deregister. Use of a CoAP client is just a convenience for now to send the commands; CoAP isn't necessary to send the commands. Even better would be to add a CLI to the stats_reader client to send commands. 
-* Remote Server: libcoap example server; receives gcoap CLI requests, which generate Observe notifications. This client doesn't doesn't do anything with the requests. It just receives them so the gcoap server can generate Observe notifications.
+1. Server: gcoap CLI; manually initialize the ``fe80::bbbb:2`` static address
+2. Client: gcoaptest observer example; see file comment to run it
+3. Remote Client: libcoap example client; sends commands to soscoap stats_reader. For example, commands the reader to deregister. Use of a CoAP client is just a convenience for now to send the commands; CoAP isn't necessary to send the commands. Even better would be to add a CLI to the stats_reader client to send commands. 
+4. Remote Server: libcoap example server; receives gcoap CLI requests, which generate Observe notifications. This client doesn't doesn't do anything with the requests. It just receives them so the gcoap server can generate Observe notifications.
+
+Tests are implemented in `observe_test.py`. See the file comments for how to run the tests.
 
 | Test | Notes |
 | ---- | ----- |
-| GET without Observe option | Verify that basic request works. |
 | observe | See details below. |
 | toomanymemos | Try adding more observe registrations than storage allows. Reduce the maximum to 1 for simplicity. If successful, the response will not include an Observe option. Compile with:<br>`$ CFLAGS="-DGCOAP_OBS_REGISTRATIONS_MAX=1" make` |
 | toomanyobs | Try adding registrations from more endpoints (address and/or port) than storage allows. Reduce the maximum to 1 for simplicity. If successful, the response will not include an Observe option. Compile with:<br>`$ CFLAGS="-DGCOAP_OBS_CLIENTS_MAX=1" make` |
