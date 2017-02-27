@@ -1,4 +1,4 @@
-These tests exercise a gcoap Observe server. The test infrastructure is based on four components:
+These tests exercise a gcoap Observe server. The test infrastructure is based on four components, which are all setup and run within the test scripts:
 
 1. Server: gcoap CLI
 2. Client: gcoaptest observer example
