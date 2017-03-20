@@ -7,7 +7,7 @@
  * [[Status|gcoap-Status]]
  * [[Features|gcoap-Features]]
  * [[Structure|gcoap-Structure]]
- * [[Memory Use|gcoap-MemoryUse]]
+ * [[Memory Use|Memory-Use]]
  * [[Functional Tests|Functional-Tests]]
  * [[Unit Tests|Unit-Tests]]
  * [[nanocoap, yacoap, and gcoap Compared|nanocoap,-yacoap,-and-gcoap-compared]]
