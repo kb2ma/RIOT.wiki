@@ -3,8 +3,9 @@
 
 We investigated...
 
-| text | data | bss  | dec  | Notes |
-| ---- | ---- | ---- | ---- | ----- |
+
+| text | data |  bss |  dec | Notes |
+| ---: | ---: | ---: | ---: | :---- |
 | 2143 |  204 | 1182 | 3529 | gcoap.o -- 2 observers and 2 registrations |
 | 2059 |  160 | 1182 | 3401 | gcoap.o -- 1 observer and 1 registration |
 | 1102 |    0 |    0 | 1102 | nanocoap.o |
@@ -18,8 +19,8 @@ We investigated...
 
 # libcoap
 
-| text | data | bss  | dec  | Notes |
-| ---- | ---- | ---- | ---- | ----- |
+| text | data |  bss | dec  | Notes |
+| ---: | ---: | ---: |---: | :---   |
 | 3351 |  0 | 1404 | 4755 | net.o      |
 | 3216 |  0 |   0  |3216  | resource.o  |
 | 1373 |  0 |   0  |1373  | uri.o       |
