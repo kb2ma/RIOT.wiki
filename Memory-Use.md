@@ -1,23 +1,23 @@
+This page shows memory use for gcoap, and for comparison, libcoap.
 
 # gcoap with Observe
 
-We investigated...
-
-
 | text | data |  bss | Notes |
 | ---: | ---: | ---: | :---- |
-| 2143 |  204 | 1182 | gcoap.o -- 2 observers and 2 registrations<br>(text 2059 and data 160 if 1 observer and 1 registration) |
+| 2143 |  204 | 1182 | gcoap.o -- 2 observers and 2 registrations<br>1 observer and 1 registration: text 2059, data 160<br>Before addition of Observe: text 1347, data 116 |
 | 1102 |    0 |    0 | nanocoap.o |
 | 349  |    0 |    0 | nanocoap_sock.o |
 | 3594 |  204 | 1182 | **Total** -- 2 observers and 2 registrations<br>(text 3510 and data 160 if 1 observer and 1 registration) |
 
 ### Notes
-1. 1024 B of bss for gcoap.o is the standard thread stack.
+1. The standard thread stack consumes 1024 B of bss in gcoap.o.
 2. nanocoap includes `coap_build_reply()`, `coap_reply_simple()`, and `coap_well_known_core_default_handler()`. Not needed by gcoap.
 3. nanocoap includes `nanocoap_sock.c` in Makefile.nanocoap. Not needed by gcoap.
 
 
 # libcoap
+
+libcoap includes more functionality -- client-side Observe as well as Block, more coverage of options like Uri-Query, and generally more detailed handling.
 
 | text | data |  bss | Notes |
 | ---: | ---: | ---: | :---  |
