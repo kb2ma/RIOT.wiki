@@ -7,7 +7,7 @@ This page shows memory use for gcoap, and for comparison, libcoap.
 | 2143 |  204 | 1182 | gcoap.o -- 2 observers and 2 registrations<br>1 observer and 1 registration: text 2059, data 160<br>Before addition of Observe: text 1347, data 116 |
 | 1102 |    0 |    0 | nanocoap.o |
 | 349  |    0 |    0 | nanocoap_sock.o |
-| 3594 |  204 | 1182 | **Total** -- 2 observers and 2 registrations<br>(text 3510 and data 160 if 1 observer and 1 registration) |
+| 3594 |  204 | 1182 | **Total** -- 2 observers and 2 registrations<br>1 observer and 1 registration: text 3510, data 160 |
 
 ### Notes
 1. The standard thread stack consumes 1024 B of bss in gcoap.o.
