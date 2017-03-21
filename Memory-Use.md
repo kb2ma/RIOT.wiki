@@ -9,5 +9,5 @@ We investigated...
 
 ### Notes
 1. 1024 B of bss for gcoap.o is the standard thread stack.
-2. nanocoap includes coap_build_reply(), coap_reply_simple(), and coap_well_known_core_default_handler(). Not needed by gcoap.
-3. nanocoap includes nanocoap_sock.c in Makefile.nanocoap. Not needed by gcoap.
+2. nanocoap includes `coap_build_reply()`, `coap_reply_simple()`, and `coap_well_known_core_default_handler()`. Not needed by gcoap.
+3. nanocoap includes `nanocoap_sock.c` in Makefile.nanocoap. Not needed by gcoap.
