@@ -34,7 +34,7 @@ libcoap includes more functionality -- client-side Observe as well as Block, mor
 |   50 |  0 |   0  | hashkey.o   |
 |   38 |  0 |   0  | str.o       |
 |   12 |  0 |   0  | subscribe.o |
-|11327 | 168 | 1404 | **Total** |
+|11327 | 169 | 1404 | **Total** |
 
 ### Notes
 1. libcoap also uses heap for dynamic allocations
