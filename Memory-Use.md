@@ -1,4 +1,4 @@
-This page shows memory use for gcoap, and for comparison, libcoap.
+This page shows memory use for gcoap, and for comparison, libcoap. Both examples show the values for a build using the samr21-xpro board.
 
 # gcoap with Observe
 
@@ -19,6 +19,8 @@ This page shows memory use for gcoap, and for comparison, libcoap.
 
 libcoap includes more functionality -- client-side Observe as well as Block, more coverage of options like Uri-Query, and generally more detailed handling.
 
+At the same time, libcoap also uses heap space for dynamic allocations.
+
 | text | data |  bss | Notes |
 | ---: | ---: | ---: | :---  |
 | 3351 |  0 | 1404 | net.o      |
@@ -35,6 +37,3 @@ libcoap includes more functionality -- client-side Observe as well as Block, mor
 |   38 |  0 |   0  | str.o       |
 |   12 |  0 |   0  | subscribe.o |
 |11327 | 169 | 1404 | **Total** |
-
-### Notes
-1. libcoap also uses heap for dynamic allocations
