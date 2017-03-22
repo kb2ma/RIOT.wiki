@@ -37,3 +37,6 @@ At the same time, libcoap also uses heap space for dynamic allocations.
 |   38 |  0 |   0  | str.o       |
 |   12 |  0 |   0  | subscribe.o |
 |11327 | 169 | 1404 | **Total** |
+
+### Notes
+1. Compiled using the `WITH_POSIX` flag.
