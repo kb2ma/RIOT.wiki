@@ -11,7 +11,7 @@ This page shows memory use for gcoap, and for comparison, libcoap. Both examples
 
 ### Notes
 1. The standard thread stack consumes 1024 B of bss in gcoap.o.
-2. nanocoap includes `coap_build_reply()`, `coap_reply_simple()`, and `coap_well_known_core_default_handler()`. Not needed by gcoap.
+2. nanocoap includes `coap_build_reply()`, `coap_handle_req()`, `coap_reply_simple()`, and `coap_well_known_core_default_handler()`. Not needed by gcoap.
 3. nanocoap includes `nanocoap_sock.c` in Makefile.nanocoap. Not needed by gcoap.
 
 
