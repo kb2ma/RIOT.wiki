@@ -1,4 +1,4 @@
-This page shows memory use for gcoap, and for comparison, libcoap. Both examples show the values for a build using the samr21-xpro board.
+This page shows memory use for gcoap, and for comparison, libcoap. Values are generated using the samr21-xpro board.
 
 # gcoap with Observe
 
