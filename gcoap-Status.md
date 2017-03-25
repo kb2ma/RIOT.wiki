@@ -6,7 +6,7 @@ Pending PRs as of Mar 2017:
 | --- | ---------- |
 | [#6243](https://github.com/RIOT-OS/RIOT/pull/6243) | We recently improved test coverage with Pexpect-based [functional tests](https://github.com/kb2ma/RIOT/wiki/Functional-Tests). This work exposed an error in the gcoap client implementation, and this PR fixes it. |
 | [#6469](https://github.com/RIOT-OS/RIOT/pull/6469) | Implements the server side of the Observe protocol |
-| [#6786](https://github.com/RIOT-OS/RIOT/pull/6786) | Patches nanocoap to allow exclusion of functions that gcoap does not use. Reduces gcoap text section by 743B. |
+| [#6786](https://github.com/RIOT-OS/RIOT/pull/6786) | Patches nanocoap to allow exclusion of functions that gcoap does not use. Reduces gcoap text section by 743 B. See the [Memory Use](https://github.com/kb2ma/RIOT/wiki/Memory-Use) page. |
 
 ## Major Features ToDo
 1. Confirmable messaging -- message type CON/ACK
