@@ -9,7 +9,7 @@ Pending PRs as of Mar 2017:
 | [#6786](https://github.com/RIOT-OS/RIOT/pull/6786) | Patches nanocoap to allow exclusion of functions that gcoap does not use. Reduces gcoap text section by 743 B. See the [Memory Use](https://github.com/kb2ma/RIOT/wiki/Memory-Use) page. |
 
 ## Major Features ToDo
-1. Confirmable messaging -- message type CON/ACK
+1. Confirmable messaging -- message type CON/ACK and RST
 1. Block protocol (RFC 7959)
 1. Observe protocol, client side (RFC 7641)
 1. Security -- DTLS? OSCOAP?
