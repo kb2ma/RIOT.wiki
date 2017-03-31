@@ -1,1 +1,1 @@
-We wish to create a typical data collection application in RIOT. This app will help us develop gcoap by using it as we expect others will.
+This section describes a typical data collection application we are creating in RIOT. This app will help us develop and exercise gcoap by using it as we expect others will.
