@@ -13,6 +13,7 @@
  * [[Archive|https://github.com/kb2ma/RIOT/wiki/gcoap-Archive]]
 
 ## Data Collection
+ * [[Overview|Data-Collection-Overview]]
  * [[Simple App|Simple-App]]
 
 ## Branches
