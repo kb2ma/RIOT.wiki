@@ -1,0 +1,1 @@
+We wish to create a typical data collection application in RIOT. This app will help us develop gcoap by using it as we expect others will.
