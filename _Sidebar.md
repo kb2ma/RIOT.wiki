@@ -12,5 +12,8 @@
  * [[Unit Tests|Unit-Tests]]
  * [[Archive|https://github.com/kb2ma/RIOT/wiki/gcoap-Archive]]
 
+## Data Collection
+ * [[Simple App|Simple-App]]
+
 ## Branches
  * [[Branches]]
