@@ -1,4 +1,4 @@
-This app collects readings from a temperature sensor. RIOT includes support for the JEDEC JC42.4 standard, and this app uses a compliant sensor, the Microchip [MCP9808](http://ww1.microchip.com/downloads/en/DeviceDoc/25095A.pdf).
+This app collects readings from a temperature sensor. RIOT includes support for the JEDEC JC-42.4 standard, and this app uses a compliant sensor, the Microchip [MCP9808](http://ww1.microchip.com/downloads/en/DeviceDoc/25095A.pdf).
 
 # Hardware
 We connect the Adafruit [MCP9808 breakout board](https://www.adafruit.com/products/1782) to a SAMR21 Xplained Pro board via I2C. The pins are:
