@@ -10,7 +10,7 @@ Server-side Observe capability is added in PR [#6469](https://github.com/RIOT-OS
 | 2851 |  204 | 1182 | **Total** -- 2 observers and 2 registrations<br>1 observer and 1 registration: text 2767, data 160 |
 
 ### Notes
-1. The standard thread stack consumes 1024 B of bss in gcoap.o.
+1. The standard thread stack consumes 1024 B of bss in gcoap.o. We plan to experiment with the stack size for further memory reduction. 
 2. Uses PR [#6786](https://github.com/RIOT-OS/RIOT/pull/6786) to exclude unneeded `nanocoap_sock.c`, and `coap_build_reply()`, `coap_handle_req()`, `coap_reply_simple()`, and `coap_well_known_core_default_handler()` from `nanocoap.c`. Reduces text section by 743 B.
 
 # libcoap
