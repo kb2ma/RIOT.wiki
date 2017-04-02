@@ -3,7 +3,7 @@ This section describes a typical data collection application we are creating wit
 As of Apr 2017, we are able to collect readings from a temperature sensor from its test code, and output to a terminal.
 
 # Roadmap
-1. Use SAUL to collect data.
+1. Use generic SAUL API to collect data.
 1. Use gcoap to send data to Nethead.
 1. Output data to a time series graph.
 1. Use CBOR to encode data.
