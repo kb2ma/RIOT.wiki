@@ -1,4 +1,8 @@
-This page shows memory use for gcoap, and for comparison, libcoap. Values are generated using the samr21-xpro board.
+This page shows memory use for gcoap, and for comparison, libcoap. Values are generated using the samr21-xpro board, with the command:
+
+```
+BOARD=samr21-xpro make info-objsize
+```
 
 # gcoap with Observe extension
 Server-side Observe capability is added in PR [#6469](https://github.com/RIOT-OS/RIOT/pull/6469).
