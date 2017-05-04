@@ -1,6 +1,6 @@
 This section describes a typical data collection application we are creating with RIOT. This app will help us develop and exercise gcoap by using it as we expect others will.
 
-As of Apr 2017, we are able to collect readings from a temperature sensor using the SAUL API, and output to a terminal.
+As of May 2017, we are able to collect readings from a temperature sensor using the SAUL API, and output to a terminal.
 
 # Roadmap
 1. Use gcoap to send data to Nethead, via Observe.
