@@ -1,6 +1,6 @@
 gcoap is a CoAP implementation for RIOT. It uses [nanocoap](https://github.com/kaspar030/sock/tree/master/nanocoap) for base CoAP structs and functionality. See the description of features in the links at right, and the table of milestones below.
 
-Pending PRs as of Apr 2017:
+Pending PRs as of May 2017:
 
 | PR  | Description |
 | --- | ---------- |
