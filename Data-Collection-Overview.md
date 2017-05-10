@@ -4,6 +4,6 @@ As of May 2017, we are able to collect readings from a temperature sensor using 
 
 # Roadmap
 1. Use gcoap to send data to Nethead, via Observe.
-1. Output data to a time series graph.
 1. Use CBOR (and SenML?) to encode data.
+1. Output data to a time series graph.
 1. Adapt COMI to send/receive data?
