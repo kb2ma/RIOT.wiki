@@ -1,6 +1,6 @@
 This section describes a typical data collection application we are creating with RIOT. This app helps us develop and exercise gcoap by using it as we expect others will.
 
-As of May 2017, the app includes these features:
+As of May 2017, the app includes the features below. See the [README](https://github.com/kb2ma/riot-data-collector) for more details.
 
 1. Collects readings from a temperature sensor using the SAUL API
 1. Uses gcoap to send data to [Datahead](https://github.com/kb2ma/datahead), via Observe.
