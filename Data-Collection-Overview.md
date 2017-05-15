@@ -7,7 +7,7 @@ As of May 2017, the app includes the features below. See the project [README](ht
 1. Supports several networking setups:
    1. RPL-based wireless through a border router
    1. SLIP-based on a border router
-   1. native-based for testing networking
+   1. native-based to test application messaging
 
 # Roadmap
 1. Use CBOR (and SenML?) to encode data.
