@@ -14,7 +14,6 @@
 
 ## Data Collection
  * [[Overview|Data-Collection-Overview]]
- * [[Simple Temperature App|Simple-Temperature-App]]
 
 ## Branches
  * [[Branches]]
