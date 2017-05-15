@@ -1,4 +1,4 @@
-This section describes a typical data collection application we created with RIOT. This app helps us develop and exercise gcoap by using it as we expect others will.
+This section describes a practical data collection application we created with RIOT. This app helps us develop and exercise gcoap by using it as we expect others will.
 
 As of May 2017, the app includes the features below. See the project [README](https://github.com/kb2ma/riot-data-collector) for more details.
 
