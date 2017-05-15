@@ -1,9 +1,15 @@
-This section describes a typical data collection application we are creating with RIOT. This app will help us develop and exercise gcoap by using it as we expect others will.
+This section describes a typical data collection application we are creating with RIOT. This app helps us develop and exercise gcoap by using it as we expect others will.
 
-As of May 2017, we are able to collect readings from a temperature sensor using the SAUL API, and output to a terminal.
+As of May 2017, the app includes these features:
+
+1. Collects readings from a temperature sensor using the SAUL API
+1. Uses gcoap to send data to [Datahead](https://github.com/kb2ma/datahead), via Observe.
+1. Supports several networking setups:
+   1. RPL-based wireless through a border router
+   1. SLIP-based on a border router
+   1. native-based for testing networking
 
 # Roadmap
-1. Use gcoap to send data to Nethead, via Observe.
 1. Use CBOR (and SenML?) to encode data.
 1. Output data to a time series graph.
 1. Adapt COMI to send/receive data?
