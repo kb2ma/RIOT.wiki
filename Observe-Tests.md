@@ -13,7 +13,7 @@ Tests are implemented in [`observe_test.py`](https://github.com/kb2ma/gcoap-test
 | toomanymemos | Try adding more Observe registrations for a single endpoint (address and/or port) than storage allows. Reduce the maximum to 1 for simplicity. If successful, the response will not include an Observe option. Compile gcoap with:<br>`$ CFLAGS="-DGCOAP_OBS_REGISTRATIONS_MAX=1" make` |
 | toomany4resource | Try registering more than one endpoint (address and/or port) for a resource.  |
 | two-observers | Register two observers, each for a different resource. This test succeeds when gcoap accepts two or more observers and memos, such as [riot-gcoap-test](https://github.com/kb2ma/riot-gcoap-test). To test failure, compile gcoap with:<br>`$ CFLAGS="-DGCOAP_OBS_CLIENTS_MAX=1" make`|
-| reg-cleanup | Register two memos for a single observer, unregister one of them, then register for a different observer. Tests failure to unregister properly. |
+| reg-cleanup | Register two memos for a single observer, unregister one of them, then register for a different observer. Tests failure to unregister properly. Also requires gcoap to accept two or more observers and memos, such as [riot-gcoap-test](https://github.com/kb2ma/riot-gcoap-test). |
 
 ### observe test internals
 
