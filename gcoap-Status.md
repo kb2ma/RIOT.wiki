@@ -4,7 +4,6 @@ Pending PRs as of May 2017:
 
 | PR  | Description |
 | --- | ---------- |
-| [#6469](https://github.com/RIOT-OS/RIOT/pull/6469) | Implements the server side of the Observe protocol. |
 | [#6786](https://github.com/RIOT-OS/RIOT/pull/6786) | Patches nanocoap to allow exclusion of functions that gcoap does not use. Reduces gcoap text section by 743 B. See the [Memory Use](https://github.com/kb2ma/RIOT/wiki/Memory-Use) page. |
 
 Also see the example [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview) for use of gcoap.
@@ -22,3 +21,4 @@ Also see current [issues](https://github.com/kb2ma/RIOT/issues).
 | ------- | ----------- |
 | 2016.10 | GNRC-based gcoap (PR [#5598](https://github.com/RIOT-OS/RIOT/pull/5598)) |
 | 2017.01 | Reimplement networking code to use sock rather than GNRC (PR [#6117](https://github.com/RIOT-OS/RIOT/pull/6117))
+| 2017.07 | Server side of the Observe protocol (PR [#6469](https://github.com/RIOT-OS/RIOT/pull/6469))
