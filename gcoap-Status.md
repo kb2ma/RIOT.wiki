@@ -1,5 +1,7 @@
 gcoap is a CoAP implementation for RIOT. It uses [nanocoap](https://github.com/kaspar030/sock/tree/master/nanocoap) for base CoAP structs and functionality. See the description of features in the links at right, and the table of milestones below.
 
+As of June 2017, we are implementing [confirmable messaging](https://github.com/kb2ma/RIOT/wiki/Confirmable-Messaging).
+
 Pending PRs as of June 2017:
 
 | PR  | Description |
