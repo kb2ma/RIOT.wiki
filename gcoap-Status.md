@@ -6,6 +6,8 @@ Pending PRs as of June 2017:
 
 | PR  | Description |
 | --- | ---------- |
+| [#7162](https://github.com/RIOT-OS/RIOT/pull/7162)| | Updates package for nanocoap to use a consistent byte ordering for the message ID for a request. |
+| [#7121](https://github.com/RIOT-OS/RIOT/pull/7121)| | Protects internal state for multithreaded use. There are a couple of attributes that are affected. |
 | [#6786](https://github.com/RIOT-OS/RIOT/pull/6786) | Patches nanocoap to allow exclusion of functions that gcoap does not use. Reduces gcoap text section by 743 B. See the [Memory Use](https://github.com/kb2ma/RIOT/wiki/Memory-Use) page. |
 
 Also see the example [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview) for use of gcoap.
