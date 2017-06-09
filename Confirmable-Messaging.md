@@ -12,8 +12,9 @@ The server responds with an empty ACK at b. The semantic response in c actually 
 ```
 a. CON -->
 b. <-- ACK
-c. <-- CON
-d. ACK -->
+c. ...
+d. <-- CON
+e. ACK -->
 ```
 
 3. _NON request and response_
