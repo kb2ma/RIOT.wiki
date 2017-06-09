@@ -40,7 +40,7 @@ A notification response to an Observe request may be non-confirmable. gcoap alre
 a. NON/CON -->
 b. ...
 c. <-- NON
-[ d. RST --> ]*
+( d. RST --> )
 ```
 (d) is possible per RFC 7641, but not supported currently.
 
