@@ -4,32 +4,34 @@ This page describes the various messaging scenarios that gcoap must handle, part
 This is the most common confirmable scenario.
 ```
 a. CON -->
-b. <-- ACK
+b. <-- ACK/RST
 ```
 
 2. _CON request, separate response_
-The server responds with an empty ACK at b. The semantic response in c actually is a request back to the client. So, the client must retain the request memo until c.
+The server responds with an empty ACK at b. The semantic response in (d) actually is a request back to the client. So, the client must retain the request memo until c.
 ```
 a. CON -->
 b. <-- ACK
 c. ...
 d. <-- CON
-e. ACK -->
+e. ACK/RST -->
 ```
+Can the "response" at (d) be NON?
 
 3. _NON request and response_
 This is the common non-confirmable sequence that gcoap already handles.
 ```
 a. NON -->
-b. <-- NON
+b. <-- NON/RST
 ```
+RST not handled currently.
 
 4. _NON request, CON response_
 The response to a non-confirmable request conceivably could be confirmable.
 ```
 a. NON -->
 b. <-- CON
-c. ACK -->
+c. ACK/RST -->
 ```
 
 5. _NON Observe notification_
@@ -38,7 +40,9 @@ A notification response to an Observe request may be non-confirmable. gcoap alre
 a. NON/CON -->
 b. ...
 c. <-- NON
+[ d. RST --> ]*
 ```
+(d) is possible per RFC 7641, but not supported currently.
 
 6. _CON Observe notification_
 A notification response to an Observe request also may be confirmable. In fact, the server _must_ send a confirmable notification at least once a day. Conceptually, a confirmable notification is like the separate response in scenario 2.
@@ -46,5 +50,5 @@ A notification response to an Observe request also may be confirmable. In fact, 
 a. NON/CON -->
 b. ...
 c. <-- CON
-d. ACK -->
+d. ACK/RST -->
 ```
