@@ -24,7 +24,7 @@ This is the common non-confirmable sequence that gcoap already handles.
 a. NON -->
 b. <-- NON/RST
 ```
-RST not handled currently.
+A RST response at (b) is optional if the server can't process (the request. However, gcoap does not generate this response.
 
 4. _NON request, CON response_
 The response to a non-confirmable request conceivably could be confirmable.
