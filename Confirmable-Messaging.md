@@ -8,7 +8,7 @@ b. <-- ACK/RST
 ```
 
 2. _CON request, separate response_
-The server responds with an empty ACK at b. The semantic response in (d) actually is a request back to the client. So, the client must retain the request memo until c.
+The server responds with an empty ACK at (b). The semantic response in (d) actually is a request back to the client. So, the client must retain the request memo until (c).
 ```
 a. CON -->
 b. <-- ACK
@@ -22,9 +22,9 @@ Can the "response" at (d) be NON?
 This is the common non-confirmable sequence that gcoap already handles.
 ```
 a. NON -->
-b. <-- NON/RST
+b. <-- NON/(RST)
 ```
-A RST response at (b) is optional if the server can't process (the request. However, gcoap does not generate this response.
+A RST response at (b) is optional if the server can't process the request. However, gcoap does not generate this response.
 
 4. _NON request, CON response_
 The response to a non-confirmable request conceivably could be confirmable.
