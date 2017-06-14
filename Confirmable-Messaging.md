@@ -29,27 +29,18 @@ b. <-- NON/(RST)
 ```
 A RST response at (b) is optional if the server can't process the request. However, gcoap does not generate this response.
 
-4. _NON request, CON response_
-
-The response to a non-confirmable request conceivably could be confirmable.
-```
-a. NON -->
-b. <-- CON
-c. ACK/RST -->
-```
-
-5. _NON Observe notification_
+4. _NON Observe notification_
 
 A notification response to an Observe request may be non-confirmable. gcoap already handles this scenario.
 ```
-a. NON/CON -->
+a. NON -->
 b. ...
 c. <-- NON
 ( d. RST --> )
 ```
 (d) is possible per RFC 7641, but not supported currently.
 
-6. _CON Observe notification_
+5. _CON Observe notification_
 
 A notification response to an Observe request also may be confirmable. In fact, the server _must_ send a confirmable notification at least once a day. Conceptually, a confirmable notification is like the separate response in scenario 2.
 ```
@@ -57,4 +48,13 @@ a. NON/CON -->
 b. ...
 c. <-- CON
 d. ACK/RST -->
+```
+
+6. _NON request, CON response_ (_NOT_ supported)
+
+Theoretically, the response to a non-confirmable request could be confirmable. I can't imagine this scenario though, because the request from the client at (a) is non-confirmable. If the client wanted to ensure it received a response, it would have sent the request confirmably.
+```
+a. NON -->
+b. <-- CON
+c. ACK/RST -->
 ```
