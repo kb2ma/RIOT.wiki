@@ -7,6 +7,9 @@ This is the most common confirmable scenario.
 a. CON -->
 b. <-- ACK/RST
 ```
+Server implementation is simple. The server at (b) reads the request, and uses message type ACK. Currently, the server always uses a NON message type.
+
+Client implementation requires the ability to resend, as added to gcoap_request_memo_t.
 
 2. _CON request, separate response_
 
@@ -15,10 +18,12 @@ The server responds with an empty ACK at (b). The semantic response in (d) actua
 a. CON -->
 b. <-- ACK
 c. ...
-d. <-- CON
+d. <-- CON (NON)
 e. ACK/RST -->
 ```
-Can the "response" at (d) be NON?
+The server handling at (b) is similar to scenario (1). However, the response is an empty message, so the gcoap code internal handling must ensure any token is removed.
+
+The server's semantic response at (d) is treated essentially as a new request. However, the response reuses the token from the original request at (a). We must add this ability to the nanocoap API. Also, the response at (d) may be sent non-confirmably, but there are no extra issues with this choice.
 
 3. _NON request and response_
 
