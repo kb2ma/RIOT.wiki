@@ -19,7 +19,7 @@ a. CON -->
 b. <-- ACK
 c. ...
 d. <-- CON (NON)
-e. ACK/RST -->
+e. ACK/RST, if CON request -->
 ```
 The server handling at (b) is similar to scenario (1). However, the response is an empty message, so the gcoap code internal handling must ensure any token is removed.
 
