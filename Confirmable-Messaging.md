@@ -9,7 +9,7 @@ b. <-- ACK/RST
 ```
 Server implementation is simple. The server at (b) reads the request, and uses message type ACK. Currently, the server always uses a NON message type.
 
-Client implementation requires the ability to resend, as added to gcoap_request_memo_t.
+Client implementation requires the ability to resend, as added to gcoap_request_memo_t. gcoap's approach is similar to nanocoap's, in `nanocoap_get()`. gcoap reuses the macros for timeout, maximum number of retransmissions, etc. gcoap stores the count of remaining sends in the `send_limit` attribute. gcoap reuses its existing timeout mechanism for non-confirmable messages.
 
 2. _CON request, separate response_
 
