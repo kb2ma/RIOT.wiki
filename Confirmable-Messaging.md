@@ -9,7 +9,7 @@ b. <-- ACK/RST
 ```
 Server implementation is simple. The server at (b) reads the request, and responds with message type ACK. Currently, the server always uses a NON message type.
 
-Client implementation begins with marking a request as confirmable. The sender must call `coap_hdr_set_type()` after `gcoap_req_init()`.
+Client implementation begins with marking a request as confirmable. The sender must call `coap_hdr_set_type()` after `gcoap_req_init()`. Alternatively, the sender can use the new, finely grained `gcoap_req_init_opts()`, which includes message type.
 
 gcoap recognizes the confirmable request in `gcoap_req_send2()`. gcoap_request_memo_t has been extended to support the ability to resend a PDU. gcoap reuses nanocoap's macros for timeout, maximum number of retransmissions, etc., as seen in `nanocoap_get()`. gcoap reuses its existing timeout mechanism for non-confirmable messages. A message is resent by the gcoap thread, within the event loop mechanism. If resends are exhausted, the response handler callback is executed, as it is for non-confirmable messages.
 
@@ -27,7 +27,7 @@ e. ACK/RST, if CON request -->
 ```
 The server handling at (b) is similar to scenario (1). However, the response is an empty message, so gcoap's internal handling must ensure any token is removed.
 
-The server's semantic response at (d) is treated essentially as a new request. However, the response reuses the token from the original request at (a). We must add this ability to the nanocoap API. Also, the response at (d) may be sent non-confirmably, but there are no extra issues with this choice.
+The server's semantic response at (d) is treated essentially as a new request. However, the response reuses the token from the original request at (a). This requirement means the server must use `gcoap_req_init_opts()` to generate the PDU. Also, the response at (d) may be sent non-confirmably, but there are no extra issues with this choice.
 
 3. _NON request and response_
 
