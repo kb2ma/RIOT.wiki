@@ -13,11 +13,11 @@ Client implementation begins with marking a request as confirmable. The sender m
 
 gcoap recognizes the confirmable request in `gcoap_req_send2()`. gcoap_request_memo_t has been extended to support the ability to resend a PDU. gcoap reuses nanocoap's macros for timeout, maximum number of retransmissions, etc., as seen in `nanocoap_get()`. gcoap reuses its existing timeout mechanism for non-confirmable messages. A message is resent by the gcoap thread, within the event loop mechanism. If resends are exhausted, the response handler callback is executed, as it is for non-confirmable messages.
 
-In order to resend a PDU, gcoap must have access to the contents of the sent buffer. Initially, we plan to copy this buffer to the new resend_bufs array in gcoap_state. However, it looks entirely feasible to use an alternative, synchronous approach. In other words, the initial request can block the sending thread after sending the message. gcoap then can maintain a pointer to the original PDU buffer for resends on the gcoap thread. When gcoap receives the response from the server or retries are exhausted, the sending thread can be resumed. This approach is similar to nanocoap's approach in `nanocoap_get()`, which is implemented with a single thread and blocks waiting for the response.
+In order to resend a PDU, gcoap must have access to the contents of the sent buffer. Initially, we plan to copy this buffer to the new resend_bufs array in gcoap_state. However, it looks feasible to use an alternative, synchronous approach that does not require this buffer. In other words, the initial request can block the sending thread after sending the message. gcoap then can maintain a pointer to the original PDU buffer for resends on the gcoap thread. When gcoap receives the response from the server or retries are exhausted, the sending thread can be resumed. This approach is similar to nanocoap's approach in `nanocoap_get()`, which is implemented with a single thread and blocks waiting for the response.
 
 2. _CON request, separate response_
 
-The server responds with an empty ACK at (b). The semantic response in (d) actually is a request back to the client. So, the client must retain the request memo until (c).
+The server responds with an empty ACK at (b). The semantic response in (d) actually is a request back to the client. So, the client must retain the request memo until (e).
 ```
 a. CON -->
 b. <-- ACK
@@ -25,7 +25,7 @@ c. ...
 d. <-- CON (NON)
 e. ACK/RST, if CON request -->
 ```
-The server handling at (b) is similar to scenario (1). However, the response is an empty message, so the gcoap code internal handling must ensure any token is removed.
+The server handling at (b) is similar to scenario (1). However, the response is an empty message, so gcoap's internal handling must ensure any token is removed.
 
 The server's semantic response at (d) is treated essentially as a new request. However, the response reuses the token from the original request at (a). We must add this ability to the nanocoap API. Also, the response at (d) may be sent non-confirmably, but there are no extra issues with this choice.
 
