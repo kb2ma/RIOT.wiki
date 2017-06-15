@@ -7,9 +7,13 @@ This is the most common confirmable scenario.
 a. CON -->
 b. <-- ACK/RST
 ```
-Server implementation is simple. The server at (b) reads the request, and uses message type ACK. Currently, the server always uses a NON message type.
+Server implementation is simple. The server at (b) reads the request, and responds with message type ACK. Currently, the server always uses a NON message type.
 
-Client implementation requires the ability to resend, as added to gcoap_request_memo_t. gcoap's approach is similar to nanocoap's, in `nanocoap_get()`. gcoap reuses the macros for timeout, maximum number of retransmissions, etc. gcoap stores the count of remaining sends in the `send_limit` attribute. gcoap reuses its existing timeout mechanism for non-confirmable messages.
+Client implementation begins with marking a request as confirmable. The sender must call `coap_hdr_set_type()` after `gcoap_req_init()`.
+
+gcoap recognizes the confirmable request in `gcoap_req_send2()`. gcoap_request_memo_t has been extended to support the ability to resend a PDU. gcoap reuses nanocoap's macros for timeout, maximum number of retransmissions, etc., as seen in `nanocoap_get()`. gcoap reuses its existing timeout mechanism for non-confirmable messages. A message is resent by the gcoap thread, within the event loop mechanism. If resends are exhausted, the response handler callback is executed, as it is for non-confirmable messages.
+
+In order to resend a PDU, gcoap must have access to the contents of the sent buffer. Initially, we plan to copy this buffer to the new resend_bufs array in gcoap_state. However, it looks entirely feasible to use an alternative, synchronous approach. In other words, the initial request can block the sending thread after sending the message. gcoap then can maintain a pointer to the original PDU buffer for resends on the gcoap thread. When gcoap receives the response from the server or retries are exhausted, the sending thread can be resumed. This approach is similar to nanocoap's approach in `nanocoap_get()`, which is implemented with a single thread and blocks waiting for the response.
 
 2. _CON request, separate response_
 
