@@ -1,4 +1,4 @@
-This page describes the various messaging scenarios that gcoap must handle, particularly to integrate confirmable messaging.
+This page describes the various messaging scenarios that gcoap must handle, particularly to integrate confirmable messaging. The new structs and functions mentioned below are included in a [commit](https://github.com/kb2ma/RIOT/commit/52f8c4221a5d314e4660eba75f0f8538a1e40ed4) for illustration purposes.
 
 1. _CON request, piggyback response_ 
 
