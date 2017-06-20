@@ -7,7 +7,7 @@ This is the most common confirmable scenario.
 a. CON -->
 b. <-- ACK/RST
 ```
-Server implementation is simple. The server at (b) reads the request, and responds with message type ACK.
+Server implementation is simple. The server at (b) reads the request, and responds with message type ACK. Support CON empty message ping with an RST?
 
 Client implementation begins with marking a request as confirmable. The sender must call `coap_hdr_set_type()` after `gcoap_req_init()`. Alternatively, the sender can use the new `gcoap_req_init_opts()`, which includes message type. Eventually, `gcoap_req_init()` likely will use `gcoap_req_init_opts()` internally to avoid code duplication.
 
