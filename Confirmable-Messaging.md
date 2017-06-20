@@ -5,7 +5,7 @@ This page describes the various messaging scenarios that gcoap must handle, part
 This is the most common confirmable scenario.
 ```
 a. CON -->
-b. <-- ACK/RST
+b. <-- ACK / (RST?)
 ```
 Server implementation is simple. The server at (b) reads the request, and responds with message type ACK. Support CON empty message ping with an RST?
 
