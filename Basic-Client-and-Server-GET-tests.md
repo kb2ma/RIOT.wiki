@@ -8,9 +8,10 @@ Client tests are implemented in [`riot2gcoaptest.py`](https://github.com/kb2ma/g
 
 | Test | Notes |
 | ---- | ----- |
-| `repeat-get` | Repeatedly sends a GET request to the test server. Can be combined with the `repeat-get` server test to exercise gcoap. |
+| `repeat-get` | Repeatedly sends a GET request to the test server. Can be combined with the `repeat-get` server test to exercise gcoap. Use the `-c` option to send requests confirmably. |
 | `toobig` | Sends a request where the response is too big for the gcoap input buffer. This test succeeds when gcoap times out on the response. We prefer the ability to read such a response; see [Issue #26](https://github.com/kb2ma/RIOT/issues/26). |
 | `toomany` | Sends requests to fill the buffer of open requests, to assure overflow is handled gracefully. |
+| `cmdargs` | Exercises command line argument handling without actually sending a request to a server. |
 
 # Server Tests
 Server tests are implemented in [`libcoap2riot.py`](https://github.com/kb2ma/gcoap-test/blob/master/expect/libcoap2riot.py). For the server, start the RIOT gcoap command line example. For the client, see the comments in the test file for how to run it.
