@@ -9,9 +9,9 @@ Server-side Observe capability is added in PR [#6469](https://github.com/RIOT-OS
 
 | text | data |  bss | Notes |
 | ---: | ---: | ---: | :---- |
-| 2143 |  204 | 1182 | gcoap.o -- 2 observers and 2 registrations<br>1 observer and 1 registration: text 2059, data 160<br>Before addition of Observe: text 1347, data 116 |
+| 2193 |  208 | 1182 | gcoap.o -- 2 observers and 2 registrations<br>1 observer and 1 registration: text 2113, data 164<br>Before addition of Observe: text 1347, data 116 |
 | 708  |    0 |    0 | nanocoap.o |
-| 2851 |  204 | 1182 | **Total** -- 2 observers and 2 registrations<br>1 observer and 1 registration: text 2767, data 160 |
+| 2901 |  208 | 1182 | **Total** -- 2 observers and 2 registrations<br>1 observer and 1 registration: text 2821, data 164 |
 
 ### Notes
 1. The standard thread stack consumes 1024 B of bss in gcoap.o. We plan to experiment with the stack size to further reduce memory use. 
