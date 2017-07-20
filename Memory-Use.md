@@ -4,7 +4,7 @@ This page shows memory use for gcoap, and for comparison, libcoap. Values are ge
 BOARD=samr21-xpro make info-objsize
 ```
 
-Also helpful to show size in the executable itself:
+Also helpful to show sizes in the executable itself:
 
 ```
 arm-none-eabi-nm -Sn -t d gcoap.elf
