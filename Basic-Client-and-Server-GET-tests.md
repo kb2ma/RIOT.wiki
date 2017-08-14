@@ -9,7 +9,7 @@ Client tests are implemented in [`riot2gcoaptest.py`](https://github.com/kb2ma/g
 | Test | Notes |
 | ---- | ----- |
 | `repeat-get` | Repeatedly sends a GET request to the test server. Can be combined with the `repeat-get` server test to exercise gcoap. Use the `-c` option to send requests confirmably. |
-| `con-retries` | Sends a confirmable GET request to the test server. The server ignores a configurable number of requests, to test the client's ability to retry a confirmable request. Expects `-r` parameter for the number of requests/retries to ignore.|
+| `con-retries` | Sends a confirmable GET request to the test server. The server ignores a configurable number of requests, to test the client's ability to retry a confirmable request. Expects `-r` parameter for the number of requests/retries to ignore. Expects the client to time out if the server ignores 5 requests. |
 | `toobig` | Sends a request where the response is too big for the gcoap input buffer. This test succeeds when gcoap times out on the response. We prefer the ability to read such a response; see [Issue #26](https://github.com/kb2ma/RIOT/issues/26). |
 | `toomany` | Sends requests to fill the buffer of open requests, to assure overflow is handled gracefully. Use the `-c` option to test overflow specific to a confirmable request. |
 | `cmdargs` | Exercises command line argument handling without actually sending a request to a server. |
