@@ -2,6 +2,7 @@
 
 ## RIOT General
  * [[PR Checklist|RIOT-PR-Checklist]]
+ * [[Debugging with gdbgui|Debug-gdbgui]]
 
 ## gcoap
  * [[Status|gcoap-Status]]
