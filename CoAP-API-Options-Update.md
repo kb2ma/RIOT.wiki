@@ -70,18 +70,12 @@ Sets the packet to use provisional mode for options. As mentioned, gcoap_req_ini
 
 **2. User adds other options as required.**
 
-### Current Use
-The next two steps are current use, but deprecated. gcoap_finish() is troublesome because it specifies the content format option *after* the payload has been written. The updated API will leverage the need to call coap_opt_finish() to set the content format option before writing the payload.
-### User writes payload if necessary.
-
-**3. User writes payload if necessary.**
-
-**4. gcoap_finish()**
-
-
-## New Use
 **3. User calls gcoap_opt_finish_format(pkt, content_format)**
+This step is new. Without it, use of gcoap_finish() is troublesome because it specifies the content format option *after* the payload has been written. Currently use is optional, but after some time we can require it because it simplifies some of the gcoap/nanocoap implementation. It also allows the user know exactly how many bytes are available for the payload.
 
 This function sets the packet format and calls coap_opt_finish(). Use COAP_FORMAT_NONE if no format and COAP_FORMAT_NO_PAYLOAD if no payload. If no payload, adjusts payload length to remove payload marker.
 
 **4. User writes payload if necessary, .**
+
+**5. gcoap_finish()**
+If option format still is provisional, first calls gcoap_opt_finish_format() to finalize. Then sets pkt.payload_len as it does currently. As with gcoap_opt_finish_format(), after some time we can reject a packet with options still in provisional mode.
