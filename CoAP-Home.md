@@ -1,4 +1,4 @@
-This page is the home for RIOT's CoAP support. RIOT includes two native implementations. 
+This page is the home for RIOT's [CoAP](http://coap.technology/) support. RIOT includes two native implementations. 
 
 ## nanocoap
 [[nanocoap|nanocoap-Home]] has a more granular and flexible API designed for devices with more constrained resources. 
