@@ -6,6 +6,8 @@ As of January 2018, we are implementing [confirmable messaging](https://github.c
 | --- | ---------- |
 | [#7162](https://github.com/RIOT-OS/RIOT/pull/7162) | Updates package for nanocoap to use a consistent byte ordering for the message ID for a request. |
 
+See all [related PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+).
+
 Also see the example [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview) for use of gcoap.
 
 ## Major Features ToDo
@@ -19,6 +21,7 @@ Also see current [issues](https://github.com/kb2ma/RIOT/issues).
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
-| 2016.10 | GNRC-based gcoap (PR [#5598](https://github.com/RIOT-OS/RIOT/pull/5598)) |
-| 2017.01 | Reimplement networking code to use sock rather than GNRC (PR [#6117](https://github.com/RIOT-OS/RIOT/pull/6117))
+| 2018.01 | Piggyback ACK for Confirmable (PR [#7337](https://github.com/RIOT-OS/RIOT/pull/7337))
 | 2017.07 | Server side of the Observe protocol (PR [#6469](https://github.com/RIOT-OS/RIOT/pull/6469))
+| 2017.01 | Reimplement networking code to use sock rather than GNRC (PR [#6117](https://github.com/RIOT-OS/RIOT/pull/6117))
+| 2016.10 | GNRC-based gcoap (PR [#5598](https://github.com/RIOT-OS/RIOT/pull/5598)) |
