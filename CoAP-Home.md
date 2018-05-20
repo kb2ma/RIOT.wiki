@@ -1,1 +1,7 @@
-This page is the home for RIOT's CoAP support. RIOT includes two related implementations. [[nanocoap|nanocoap-Home]] has a more granular and flexible API designed for devices with more constrained resources. [[gcoap|gcoap-Status]] has simpler, higher level API as well as its own thread-based messaging loop. gcoap reuses nanocoap's more granular functions internally.
+This page is the home for RIOT's CoAP support. RIOT includes two native implementations. 
+
+## nanocoap
+[[nanocoap|nanocoap-Home]] has a more granular and flexible API designed for devices with more constrained resources. 
+
+## gcoap
+[[gcoap|gcoap-Status]] has simpler, higher level API as well as its own thread-based messaging loop. gcoap reuses nanocoap's more granular functions internally.
