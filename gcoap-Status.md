@@ -1,22 +1,16 @@
-gcoap is an implementation for [[CoAP for RIOT|CoAP-Home]]. It uses [nanocoap](https://github.com/kaspar030/sock/tree/master/nanocoap) for base CoAP structs and functionality. See the description of features in the links at right, and the table of milestones below.
+gcoap is an implementation for [[CoAP for RIOT|CoAP-Home]]. It uses [nanocoap](https://github.com/kaspar030/sock/tree/master/nanocoap) for base CoAP structs and functionality.
 
-As of January 2018, we are implementing [confirmable messaging](https://github.com/kb2ma/RIOT/wiki/Confirmable-Messaging). See the implementation plan in [Issue #7192](https://github.com/RIOT-OS/RIOT/issues/7192). The PRs below also are pending.
+## Feature Status
 
-| PR  | Description |
-| --- | ---------- |
-| [#7162](https://github.com/RIOT-OS/RIOT/pull/7162) | Updates package for nanocoap to use a consistent byte ordering for the message ID for a request. |
+| Feature | Description |
+| ------- | ---------- |
+| Confirmable message type | Partially implemented, including piggybacked ACKs. See #7192 for details and roadmap. |
+| [Observe extension](https://tools.ietf.org/html/rfc7641) | Implemented server for non-confirmable message type. Open PR #7058 for confirmable message type. |
+| [Block extension](https://tools.ietf.org/html/rfc7959) | Not implemented |
 
-See all [related PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+).
+See [all related PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+).
 
-Also see the example [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview) for use of gcoap.
-
-## Major Features ToDo
-1. Confirmable messaging -- message type CON/ACK and RST
-1. Block protocol (RFC 7959)
-1. Observe protocol, client side (RFC 7641)
-1. Security -- DTLS? OSCOAP?
-
-Also see current [issues](https://github.com/kb2ma/RIOT/issues).
+Also see an example [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview) for use of gcoap.
 
 ## Milestones
 | Release | Description |
