@@ -16,6 +16,11 @@ See the online [API documentation](http://doc.riot-os.org/group__net__gcoap.html
 
 Also see an example [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview).
 
+## Roadmap
+Below are other features we have in mind.
+
+* API update for 'finish' functions. Deprecate `gcoap_finish()` in favor of `gcoap_opt_finish_format()`. See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for a description.
+
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
