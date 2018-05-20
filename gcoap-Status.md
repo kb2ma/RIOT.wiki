@@ -11,9 +11,10 @@ gcoap is an implementation for [[CoAP for RIOT|CoAP-Home]]. It uses [nanocoap](h
 
 See all open ['gcoap' PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+).
 
-## Other
+## Learning More
+See the online [API documentation](http://doc.riot-os.org/group__net__gcoap.html).
 
-Also see an example [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview) for use of gcoap.
+Also see an example [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview).
 
 ## Milestones
 | Release | Description |
