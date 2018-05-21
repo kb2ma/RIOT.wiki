@@ -4,10 +4,11 @@ nanocoap is an implementation for [[CoAP for RIOT|CoAP-Home]].
 
 | Feature | Description |
 | ------- | ---------- |
-| Confirmable message type | Partially implemented, including piggybacked ACKs. See [#7192](https://github.com/RIOT-OS/RIOT/pull/7192) for details and roadmap. |
-| [Observe extension](https://tools.ietf.org/html/rfc7641) | Implemented server for non-confirmable message type. Open PR [#7058](https://github.com/RIOT-OS/RIOT/pull/7058) for confirmable message type. |
-| Generic Option support | Allows the user to add options manually using a new nanocoap API. In progress in [#9156](https://github.com/RIOT-OS/RIOT/pull/7192). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details. |
-| [Block extension](https://tools.ietf.org/html/rfc7959) | Not implemented |
+| Confirmable message type | Partially implemented, including piggybacked ACKs. |
+| coap_pkt_t based message build| Uses a coap_pkt_t to create a message. In progress in [#9085](https://github.com/RIOT-OS/RIOT/pull/9085). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details.|
+| Simpler Option support | Allows the user to add options using the coap_pkt_t based API. In progress in [#9085](https://github.com/RIOT-OS/RIOT/pull/7192). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details. |
+| [Block extension](https://tools.ietf.org/html/rfc7959) |  |
+| [Observe extension](https://tools.ietf.org/html/rfc7641) | Not implemented |
 
 See all open ['nanocoap' PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+nanocoap+is%3Aopen+).
 
