@@ -1,4 +1,4 @@
-nanocoap is an implementation for [[CoAP for RIOT|CoAP-Home]].
+nanocoap is a native implementation of [[CoAP for RIOT|CoAP-Home]].
 
 ## Feature Status
 
