@@ -7,4 +7,4 @@ This page is the home for RIOT's [CoAP](http://coap.technology/) support. RIOT i
 [[gcoap|gcoap-Status]] has simpler, higher level API as well as its own thread-based messaging loop. gcoap reuses nanocoap's more granular functions internally.
 
 ## Packages
-RIOT provides packages for [libcoap](https://libcoap.net/) and [microcoap](https://github.com/1248/microcoap).
+RIOT provides packages for the [libcoap](https://libcoap.net/) and [microcoap](https://github.com/1248/microcoap) libraries.
