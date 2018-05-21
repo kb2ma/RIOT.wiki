@@ -24,7 +24,7 @@ Below are other features we have in mind.
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
-| 2018.01 | Piggyback ACK for Confirmable ([#7337](https://github.com/RIOT-OS/RIOT/pull/7337))
+| 2018.01 | Request retries for piggybacked ACK ([#7337](https://github.com/RIOT-OS/RIOT/pull/7337))
 | 2017.07 | Server side of the Observe protocol ([#6469](https://github.com/RIOT-OS/RIOT/pull/6469))
 | 2017.01 | Reimplement networking code to use sock rather than GNRC ([#6117](https://github.com/RIOT-OS/RIOT/pull/6117))
 | 2016.10 | GNRC-based gcoap ([#5598](https://github.com/RIOT-OS/RIOT/pull/5598)) |
