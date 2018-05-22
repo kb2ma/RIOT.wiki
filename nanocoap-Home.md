@@ -18,7 +18,7 @@ See the online [API documentation](http://doc.riot-os.org/group__net__nanocoap.h
 ## Roadmap
 Below are other features we have in mind.
 
-* Add module-level documentation to the API document, similar to [gcoap](http://doc.riot-os.org/group__net__gcoap.html).
+* Add module-level documentation to the API document, similar to [gcoap](http://doc.riot-os.org/group__net__gcoap.html). The primary need for a user is a guide to how to use the API.
 * The new simpler Option support described above in the Feature section is a competing approach to nanocoap's traditional direct use of the message buffer to add options. A number of application-level functions, like coap_put_option_uri() and coap_put_option_block1() use the direct approach. Do we want to deprecate these functions to encourage use of the coap_pkt_t-based functions? We could at least allow a compile-time macro to elide them if desired. Certainly gcoap will want to take this approach.
 
 ## Milestones
