@@ -20,6 +20,7 @@ Also see an example [data collection app](https://github.com/kb2ma/RIOT/wiki/Dat
 Below are other features we have in mind.
 
 * API update for 'finish' functions. Deprecate `gcoap_finish()` in favor of `gcoap_opt_finish_format()`. See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for a description.
+* Add memory tuning section to module documentation. gcoap includes a number of compile-time macros that affect memory use.
 
 ## Milestones
 | Release | Description |
