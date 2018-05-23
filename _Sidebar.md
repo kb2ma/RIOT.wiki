@@ -4,10 +4,10 @@
  * [[PR Checklist|RIOT-PR-Checklist]]
  * [[Debugging with gdbgui|Debug-gdbgui]]
 
-## gcoap
- * [[Status|gcoap-Status]]
- * [[Features|gcoap-Features]]
- * [[Structure|gcoap-Structure]]
+## RIOT CoAP
+ * [[CoAP Home|CoAP-Home]]
+
+## gcoap Internals
  * [[Memory Use|Memory-Use]]
  * [[Functional Tests|Functional-Tests]]
  * [[Unit Tests|Unit-Tests]]
