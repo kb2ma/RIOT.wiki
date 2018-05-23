@@ -1,4 +1,4 @@
-This page is the my notes on RIOT's [CoAP](http://coap.technology/) support. RIOT includes two native implementations, as well as packages for other libraries. 
+This page is the home for my notes on RIOT's [CoAP](http://coap.technology/) support. RIOT includes two native implementations, as well as packages for other libraries. 
 
 ## nanocoap
 [[nanocoap|nanocoap-Home]] has a more granular, flexible, and lower level API. Messages are processed synchronously. A CoAP client sends and receives messages in the calling application thread, or a CoAP server runs in a dedicated thread.
