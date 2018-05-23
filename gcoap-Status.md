@@ -7,7 +7,7 @@ gcoap is a native implementation of [[CoAP for RIOT|CoAP-Home]]. It uses [[nanoc
 | Confirmable message type | Partially implemented, including piggybacked ACKs. See [#7192](https://github.com/RIOT-OS/RIOT/pull/7192) for details and roadmap. |
 | [Observe extension](https://tools.ietf.org/html/rfc7641) | Implemented server for non-confirmable message type. Open PR [#7058](https://github.com/RIOT-OS/RIOT/pull/7058) for confirmable message type. |
 | Generic Option support | Allows the user to add options manually using a new nanocoap API. In progress in [#9156](https://github.com/RIOT-OS/RIOT/pull/7192). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details. |
-| [Block extension](https://tools.ietf.org/html/rfc7959) | Not implemented |
+| [Block extension](https://tools.ietf.org/html/rfc7959) | Not implemented, but should be able to reuse/build-on nanocoap implementation. |
 
 See all open 'gcoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+gcoap).
 
