@@ -10,10 +10,10 @@ nanocoap is a native implementation of [[CoAP for RIOT|CoAP-Home]].
 | [Block extension](https://tools.ietf.org/html/rfc7959) | Block1 support implemented in [#8788](https://github.com/RIOT-OS/RIOT/pull/8788). Block2 support in open PR, [#8932](https://github.com/RIOT-OS/RIOT/pull/8932).  |
 | [Observe extension](https://tools.ietf.org/html/rfc7641) | Not implemented |
 
-See all open ['nanocoap' PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+nanocoap+is%3Aopen+).
+See all open 'nanocoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+nanocoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+nanocoap).
 
 ## Learning More
-See the online [API documentation](http://doc.riot-os.org/group__net__nanocoap.html).
+See the online [API documentation](http://doc.riot-os.org/group__net__nanocoap.html). Also, see the _nanocoap_server_ example.
 
 ## Roadmap
 Below are other features we have in mind.
