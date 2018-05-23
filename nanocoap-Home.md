@@ -4,7 +4,7 @@ nanocoap is a native implementation of [[CoAP for RIOT|CoAP-Home]].
 
 | Feature | Description |
 | ------- | ---------- |
-| Confirmable message type | Partially implemented, including piggybacked ACKs. |
+| Confirmable message type | Partially implemented, including piggybacked ACKs. See `nanocoap_get()` and [#9086](https://github.com/RIOT-OS/RIOT/pull/9086) to make it more generic. |
 | coap_pkt_t based message build| Uses a coap_pkt_t to create a message. In progress in [#9085](https://github.com/RIOT-OS/RIOT/pull/9085). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details.|
 | Simpler Option support | Allows the user to add options using the coap_pkt_t based API. In progress in [#9085](https://github.com/RIOT-OS/RIOT/pull/7192). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details. |
 | [Block extension](https://tools.ietf.org/html/rfc7959) | Block1 support implemented in [#8788](https://github.com/RIOT-OS/RIOT/pull/8788). Block2 support in open PR [#8932](https://github.com/RIOT-OS/RIOT/pull/8932).  |
