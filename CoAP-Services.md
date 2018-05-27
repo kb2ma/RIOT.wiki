@@ -1,4 +1,4 @@
-CoAP services includes implementations of IETF Core [standards and drafts](https://datatracker.ietf.org/wg/core/documents/), as well as RIOT-internal projects.
+CoAP services build on the base implementations in [[CoAP for RIOT|CoAP-Home]]. Service include implementations of IETF Core [standards and drafts](https://datatracker.ietf.org/wg/core/documents/), as well as RIOT-internal projects.
 
 ## Feature Status
 
