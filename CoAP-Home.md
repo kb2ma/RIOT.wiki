@@ -1,4 +1,4 @@
-This page is the home for my notes on RIOT's [CoAP](http://coap.technology/) support. RIOT includes two native implementations, as well as packages for other libraries. 
+This page is the home for my notes on RIOT's [CoAP](http://coap.technology/) support. RIOT includes two native implementations, services built on them, as well as packages for other libraries. 
 
 ## nanocoap
 [[nanocoap|nanocoap-Home]] has a more granular, flexible, and lower level API. Messages are processed synchronously. A CoAP client sends and receives messages in the calling application thread, or a CoAP server runs in a dedicated application thread.
@@ -10,5 +10,8 @@ nanocoap is well suited for devices with less resources, or for dedicated client
 
 gcoap is well suited as a hub for more extensive message processing, or just as a simple API if resource use is not a primary concern.
 
-## Packages
+## Services
+Higher level [[CoAP services|CoAP-Services]] like a resource directory are being defined by the IETF Core working group. RIOT is working on implementations; see the working group's [documents page](https://datatracker.ietf.org/wg/core/documents/) for a full list.
+
+## Other Packages
 RIOT provides packages for the [libcoap](https://libcoap.net/) and [microcoap](https://github.com/1248/microcoap) libraries.
