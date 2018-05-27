@@ -24,5 +24,5 @@ Below are other features we have in mind.
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
-| 2018.01 | Integrate as RIOT module ([#8123](https://github.com/RIOT-OS/RIOT/pull/8123)). Historically was an external package.
-| 2018.04 | Added Block1 support ([#8788](https://github.com/RIOT-OS/RIOT/pull/8788)).
+| 2018.04 | Added Block1 support ([#8788](https://github.com/RIOT-OS/RIOT/pull/8788)). |
+| 2018.01 | Integrate as RIOT module ([#8123](https://github.com/RIOT-OS/RIOT/pull/8123)). Historically was an external package. |
