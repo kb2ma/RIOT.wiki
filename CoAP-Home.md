@@ -11,7 +11,7 @@ nanocoap is well suited for devices with less resources, or for dedicated client
 gcoap is well suited as a hub for more extensive message processing, or just as a simple API if resource use is not a primary concern.
 
 ## Services
-Higher level [[CoAP services|CoAP-Services]] like a resource directory may be built using CoAP. See the IETF Core working group [documents page](https://datatracker.ietf.org/wg/core/documents/) for examples. RIOT is developing other services on CoAP, like system monitoring.
+Higher level [[CoAP services|CoAP-Services]] like a resource directory may be built using CoAP. See the IETF CoRE working group [documents page](https://datatracker.ietf.org/wg/core/documents/) for examples. RIOT is developing other services on CoAP, like system monitoring.
 
 ## Other Packages
 RIOT provides packages for the [libcoap](https://libcoap.net/) and [microcoap](https://github.com/1248/microcoap) libraries.
