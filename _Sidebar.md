@@ -6,6 +6,7 @@
 
 ## RIOT CoAP
  * [[CoAP Home|CoAP-Home]]
+ * [[CoAP Roadmap|CoAP-Roadmap]]
 
 ## gcoap Internals
  * [[Memory Use|Memory-Use]]
