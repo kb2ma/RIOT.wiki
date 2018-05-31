@@ -11,5 +11,5 @@ The coap option functions below bring the nanocoap and gcoap APIs much closer to
 | Isolate coap_get_option...() functions| nanocoap | Rename these functions to coap_opt_get...(). Can inline the old functions on top of the new ones. Also deprecate the old function names. |
 | Add module level documentation | nanocoap | Documents the API created above and provides more direction on how to use it. |
 | API update for 'finish' functions. | gcoap | Deprecate `gcoap_finish()` after payload written in favor of `gcoap_opt_finish_format()` before payload written. Simplifies implementation. |
-| Finish block extension | nanocoap | #8932 |
+| Finish block extension | nanocoap | #8932 implements block2; block1 already complete |
 | Finish confirmable messaging | gcoap | Allow option to pause calling thread rather than copying the sent buffer. |
