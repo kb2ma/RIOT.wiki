@@ -13,4 +13,4 @@ The CoAP Option functions below bring the nanocoap and gcoap APIs much closer to
 | API update for 'finish' functions. | gcoap | | Deprecate use of `gcoap_finish()` after payload is written, in favor of `gcoap_opt_finish_format()` before payload is written. Simplifies implementation and removes gcoap-specific code. |
 | Finish Block extension | nanocoap | #8932 | open PR for block2; block1 already complete |
 | Finish Observe extension for server | gcoap | #7548 | open PR includes confirmable notifications |
-| Finish confirmable messaging | gcoap | | Add option to pause calling thread rather than copying the sent buffer. |
+| Finish confirmable messaging | gcoap | | Add option to pause calling thread rather than copying the sent buffer. Add immediate ACK with follow-on response. |
