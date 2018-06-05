@@ -15,6 +15,7 @@ Tests are implemented in [`observe_test.py`](https://github.com/kb2ma/gcoap-test
 | rereg-new-token | Re-register an endpoint for a resource with a different token from the original registration, and send a notification.  |
 | rereg-same-token | Re-register an endpoint for a resource with the same token as the original registration, and send a notification.  |
 | rereg-new-resource | Change the resource registered for a token, and send a notification.  |
+| rereg-reject-resource-used | Don't allow changing the resource for a registration if the new resource already is registered by a different observer.  |
 | rereg-reject-dup-token | Don't allow changing the token for a registration if the token already is used for a different resource.  |
 | two-observers | Register two observers, each for a different resource. This test succeeds when gcoap accepts two or more observers and memos. To test failure, compile gcoap with:<br>`$ CFLAGS="-DGCOAP_OBS_CLIENTS_MAX=1" make`|
 | reg-cleanup | Register two memos for a single observer, unregister one of them, then register for a different observer. Tests failure to unregister properly. Requires the server to provide a `/cli/stats2` resource, such as [riot-gcoap-test](https://github.com/kb2ma/riot-gcoap-test). |
