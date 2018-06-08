@@ -2,6 +2,8 @@ We would like to complete basic CoAP functionality for nanocoap and gcoap, inclu
 
 The CoAP Option functions below bring the nanocoap and gcoap APIs much closer together. In fact the gcoap API will become mostly convenience/sugar on the nanocoap API. See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details.
 
+For a summary of the goals for nanocoap, see the proposed [module documentation](https://kb2ma.github.io/riot-coap-api/nanocoap-api-doc.html), which itself will be a PR.
+
 | Subject | Library | PRs | Description |
 | ------- | ------- | --- | ----------- |
 | coap_pkt_t message build | nanocoap | #9085 | Use a coap_pkt_t when build a message. |
