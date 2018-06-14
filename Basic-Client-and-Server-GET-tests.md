@@ -13,6 +13,7 @@ Client tests are implemented in [`riot2gcoaptest.py`](https://github.com/kb2ma/g
 | `toobig` | Sends a request where the response is too big for the gcoap input buffer. This test succeeds when gcoap times out on the response. We prefer the ability to read such a response; see [Issue #26](https://github.com/kb2ma/RIOT/issues/26). |
 | `toomany` | Sends requests to fill the buffer of open requests, to assure overflow is handled gracefully. Use the `-c` option to test overflow specific to a confirmable request. <br><br>Test fails when client waits for a response (compiled with GCOAP_SEND_WAITS_FOR_RESPONSE) -- can't create overlapping requests. |
 | `cmdargs` | Exercises command line argument handling without actually sending a request to a server. |
+| `nohandler` | Verifies a response actually is received for a request when there is not a handler callback for the response.<br><br>Requires use of riot-gcoap-test app, with DEBUG enabled in gcoap.c. |
 
 # Server Tests
 Server tests are implemented in [`libcoap2riot.py`](https://github.com/kb2ma/gcoap-test/blob/master/expect/libcoap2riot.py). For the server, start the RIOT gcoap command line example. For the client, see the comments in the test file for how to run it.
