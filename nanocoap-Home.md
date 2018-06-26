@@ -14,10 +14,9 @@ See all open 'nanocoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%
 See the online [API documentation](http://doc.riot-os.org/group__net__nanocoap.html). Also, see the _nanocoap_server_ example.
 
 ## Roadmap
-Below are other features we have in mind.
+See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap. Below are other features we have in mind.
 
-* Add module-level documentation to the API document, similar to [gcoap](http://doc.riot-os.org/group__net__gcoap.html). The primary need for a user is a guide to how to use the API.
-* The new simpler Option support described above in the Feature section is a competing approach to nanocoap's traditional direct use of the message buffer to add options. A number of application-level functions, like coap_put_option_uri() and coap_put_option_block1() use the direct approach. Do we want to deprecate these functions to encourage use of the coap_pkt_t-based functions? We could at least allow a compile-time macro to elide them if desired. Certainly gcoap will want to take this approach. Also adapt [#8920](https://github.com/RIOT-OS/RIOT/pull/8920).
+* none at present
 
 ## Milestones
 | Release | Description |
