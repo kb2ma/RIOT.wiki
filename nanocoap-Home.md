@@ -16,8 +16,6 @@ See the online [API documentation](http://doc.riot-os.org/group__net__nanocoap.h
 ## Roadmap
 See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap. Below are other features we have in mind.
 
-* Add more tests for coap_get_uri() from [discussion](https://github.com/RIOT-OS/RIOT/pull/9156#discussion_r198369956) in #9156.
-
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
