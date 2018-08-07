@@ -11,12 +11,12 @@ Also added a unit testing framework to nanocoap in sock repository PR [#11](http
 
 ```
 $ cd tests/unittests
-$ OUTPUT="TEXT" make tests-gcoap
+$ OUTPUT="COLOR" make tests-gcoap
 $ make term
 
 # Try min/max token lengths
-$ OUTPUT="TEXT" CFLAGS="-DGCOAP_TOKENLEN=0" make tests-gcoap
+$ OUTPUT="COLOR" CFLAGS="-DGCOAP_TOKENLEN=0" make tests-gcoap
 $ make term
-$ OUTPUT="TEXT" CFLAGS="-DGCOAP_TOKENLEN=8" make tests-gcoap
+$ OUTPUT="COLOR" CFLAGS="-DGCOAP_TOKENLEN=8" make tests-gcoap
 $ make term
 ```
