@@ -22,6 +22,7 @@ See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and 
 * Add memory tuning section to module documentation. gcoap includes a number of compile-time macros that affect memory use.
 * [#9310](https://github.com/RIOT-OS/RIOT/pull/9310) added behavior to the client to not wait for a response to a non-confirmable request when the user does not specify a response handler. Continue this work with client and server support for [RFC 7967](https://datatracker.ietf.org/doc/rfc7967/), which specifies a No-Response option to ask the server not to send a response to certain requests.
 * [#9000](https://github.com/RIOT-OS/RIOT/pull/9000) increased gcoap stack size. A significant source of the problem was the size of the `coap_pkt_t` struct for gcoap, and [#9156](https://github.com/RIOT-OS/RIOT/pull/9156) reduces that struct size. Once that PR is complete, create a PR to reset stack size.
+* Add DTLS support. See branch and discussion in [#9450](https://github.com/RIOT-OS/RIOT/pull/9450).
 
 ## Milestones
 | Release | Description |
