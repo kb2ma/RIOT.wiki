@@ -6,7 +6,7 @@ This page is the home for my notes on RIOT's [CoAP](http://coap.technology/) sup
 nanocoap is well suited for devices with less resources, or for dedicated client or server applications.
 
 ## gcoap
-[[gcoap|gcoap-Status]] has a simpler, higher level API, and reuses nanocoap's functions internally when possible. gcoap runs in its own thread, and messages are processed asynchronously. A CoAP client sends messages from the calling application thread, but responses are received via a callback from the gcoap thread. The gcoap thread also acts as a CoAP server that executes application callbacks.
+[[gcoap|gcoap-Status]] has a simpler, higher level API, and reuses nanocoap's functions internally when possible. gcoap runs in its own thread, and messages are processed asynchronously. A CoAP client sends messages from the calling application thread, but responses are received via a callback from the gcoap thread. The gcoap thread also acts as a CoAP server that executes callbacks for application defined resources.
 
 gcoap is well suited as a hub for more extensive message processing, or just as a simple API if resource use is not a primary concern.
 
