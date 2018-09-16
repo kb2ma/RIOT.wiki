@@ -4,8 +4,8 @@
  * [[PR Checklist|RIOT-PR-Checklist]]
  * [[Debugging with gdbgui|Debug-gdbgui]]
 
-## RIOT CoAP
- * [[CoAP Home|CoAP-Home]]
+## RIOT Standards
+ * [[App Development|Standards-Based-Application-Development-in-RIOT]]
 
 ## gcoap Internals
  * [[Memory Use|Memory-Use]]
