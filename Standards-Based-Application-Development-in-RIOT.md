@@ -5,4 +5,4 @@ The IETF and other organizations  provide open standards for application develop
 | CoAP  | CoAP is an HTTP-like application protocol. See the [[information page\|CoAP-Home]] to learn about RIOT's nanocoap and gcoap interfaces. |
 | Resource Directory  | RD is a mechanism to publish and find resources provided by a server. See the [RD Client](http://doc.riot-os.org/group__net__rdcli__simple.html) implementation. |
 | CBOR  | CBOR is a binary, JSON-like data encoding. RIOT packages the [cn-cbor](http://doc.riot-os.org/group__pkg__cn-cbor.html) library. |
-| LwM2M | xxx |
+| LwM2M | LwM2M is a device management protocol from OMA. RIOT packages the Eclipse project's [Wakaama](http://doc.riot-os.org/group__pkg__wakaama.html) library. |
