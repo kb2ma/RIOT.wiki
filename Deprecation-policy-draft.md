@@ -1,5 +1,10 @@
 The conversation in RIOT [#10108](https://github.com/RIOT-OS/RIOT/pull/10108) included a the need for a deprecation policy. This document is a draft for that policy.
 
+Meta
+* Why do we need a deprecation policy?
+* Compare to other projects. What do they do?
+* Is deprecation married to a versioning policy for a particular API? Or is versioning a separate issue?
+
 Notification
 * How to mark an artifact as deprecated? Continue use of @deprecated?
 * Is there a list of all deprecated artifacts? (I think the answer is 'yes'.)
