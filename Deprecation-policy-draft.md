@@ -12,4 +12,7 @@ Lifetime
 Removal
 * What is the process for actually removing an artifact? Is this part of the release mechanism for those artifacts slated for removal with a particular release?
 
+Publication
+* How should we publish this policy? Put a file in the root directory? Add to a prominent place in the project documentation? Place it somewhere on the wiki?
+
 
