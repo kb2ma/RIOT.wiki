@@ -1,0 +1,1 @@
+The conversation in RIOT [#10108](https://github.com/RIOT-OS/RIOT/pull/10108) included a the need for a deprecation policy. This document is a draft for that policy.
