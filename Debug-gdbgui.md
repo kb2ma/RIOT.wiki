@@ -1,8 +1,10 @@
 Set `/proc/sys/kernel/yama/ptrace_scope` to 0 to allow debug as unprivileged user.
 
-   `$ sudo sysctl -w kernel/yama/ptrace_scope=0`
+    $ sudo sysctl -w kernel/yama/ptrace_scope=0
 
-1. Start RIOT app in terminal.
-1. Start gdbgui.
-1. Find the pid for gcoap, and start in gdbgui command line, with 'attach <pid>'.
-1. Set breakpoints and go.
+Start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). For example, to have gdbgui start the executable and break at the first line in main:
+
+    $ gdbgui "bin/native/cord_epsim.elf"
+
+See gdb docs for commands.
+
