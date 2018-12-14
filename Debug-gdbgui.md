@@ -1,3 +1,4 @@
+### Setup
 Set `/proc/sys/kernel/yama/ptrace_scope` to 0 to allow debug as unprivileged user.
 
     $ sudo sysctl -w kernel/yama/ptrace_scope=0
@@ -6,5 +7,8 @@ Start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). 
 
     $ gdbgui "bin/native/cord_epsim.elf"
 
-See gdb docs for commands.
+### Running
+* See breakpoints.
+* Click gdbgui Run button (tooltip "Start inferior program...").
+* Click Pause button to enter a gdb command.
 
