@@ -12,7 +12,7 @@ Start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). 
     $ gdbgui "bin/native/cord_epsim.elf"
 
 ### Running
-* See breakpoints.
+* Set breakpoints.
 * Click gdbgui Run button (tooltip "Start inferior program...").
 * Click Pause button to enter a gdb command.
 
