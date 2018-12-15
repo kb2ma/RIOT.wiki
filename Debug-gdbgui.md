@@ -7,7 +7,7 @@ Compile the program with debug symbols:
 
     $ make all-debug
 
-Start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). For example, to have gdbgui start the executable and break at the first line in main:
+Start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). For example, to have gdbgui load the executable and break at the first line in main:
 
     $ gdbgui "bin/native/cord_epsim.elf"
 
