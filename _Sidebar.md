@@ -3,6 +3,7 @@
 ## RIOT General
  * [[PR Checklist|RIOT-PR-Checklist]]
  * [[Debugging with gdbgui|Debug-gdbgui]]
+ * [[Memory Use Analysis]]
  * [[Deprecation policy draft|Deprecation-policy-draft]]
 
 ## RIOT Standards
