@@ -38,13 +38,13 @@ Use the ps command to show allocated memory per thread stack as well as memory u
 
 The command can be called from the CLI with `ps`, or programmatically with `ps()`.
 ```
-	pid | name                 | state    Q | pri | stack  ( used) | base addr  | current     
-	  - | isr_stack            | -        - |   - |   8192 (   -1) | 0x566775c0 | 0x566775c0
-	  1 | idle                 | pending  Q |  15 |   8192 (  420) | 0x566752e0 | 0x56677154 
-	  2 | main                 | running  Q |   7 |  12288 ( 3008) | 0x566722e0 | 0x56675154 
-	  3 | ipv6                 | bl rx    _ |   4 |   8192 ( 1680) | 0x566857e0 | 0x56687654 
-	  4 | udp                  | bl rx    _ |   5 |   8192 ( 1008) | 0x56681700 | 0x56683574 
-	  5 | coap                 | bl mbox  _ |   6 |   8276 ( 1572) | 0x5667dce0 | 0x5667fba8 
-	  6 | gnrc_netdev_tap      | bl rx    _ |   2 |   8192 ( 2352) | 0x566837c0 | 0x56685634 
-	    | SUM                  |            |     |  61524 (10040)
+pid | name                 | state    Q | pri | stack  ( used) | base addr  | current     
+  - | isr_stack            | -        - |   - |   8192 (   -1) | 0x566775c0 | 0x566775c0
+  1 | idle                 | pending  Q |  15 |   8192 (  420) | 0x566752e0 | 0x56677154 
+  2 | main                 | running  Q |   7 |  12288 ( 3008) | 0x566722e0 | 0x56675154 
+  3 | ipv6                 | bl rx    _ |   4 |   8192 ( 1680) | 0x566857e0 | 0x56687654 
+  4 | udp                  | bl rx    _ |   5 |   8192 ( 1008) | 0x56681700 | 0x56683574 
+  5 | coap                 | bl mbox  _ |   6 |   8276 ( 1572) | 0x5667dce0 | 0x5667fba8 
+  6 | gnrc_netdev_tap      | bl rx    _ |   2 |   8192 ( 2352) | 0x566837c0 | 0x56685634 
+    | SUM                  |            |     |  61524 (10040)
 ```
