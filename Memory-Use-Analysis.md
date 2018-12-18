@@ -1,6 +1,4 @@
-Use the approaches below to show memory use for an executable.
-
-In the examples below, we compile the gcoap example app for samr21-xpro.
+Use the approaches below to show memory use for an executable. In the examples below, we compile the gcoap example app for samr21-xpro.
 
 # Flash Storage
 The command below shows the full executable size as well as the size of compiled modules. You likely will want to focus in on a subset of the modules.
