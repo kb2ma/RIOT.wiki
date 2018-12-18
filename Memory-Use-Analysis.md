@@ -36,7 +36,7 @@ arm-none-eabi-nm -Sn -t d bin/samr21-xpro/gcoap_example.elf |grep gcoap |awk '{p
 # RAM Use
 Use the ps command to show allocated memory per thread stack as well as memory used. Must compile with DEVELHELP=1 (usually the default) to see this level of detail.
 
-The command can be called from the CLI "`ps`", or programmatically "`ps()`".
+The command can be called from the CLI with `ps`, or programmatically with `ps()`.
 ```
 	pid | name                 | state    Q | pri | stack  ( used) | base addr  | current     
 	  - | isr_stack            | -        - |   - |   8192 (   -1) | 0x566775c0 | 0x566775c0
