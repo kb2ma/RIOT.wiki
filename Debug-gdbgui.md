@@ -7,12 +7,12 @@ Compile the program with debug symbols:
 
     $ make all-debug
 
-Start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). For example, to have gdbgui load the executable and break at the first line in main:
+Start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). For example, to have gdbgui load the executable and break at the first line in main using network interface tap0:
 
-    $ gdbgui "bin/native/cord_epsim.elf"
+    $ gdbgui "bin/native/gcoap_example.elf tap0"
 
 ### Running
-* Set breakpoints.
-* Click gdbgui Run button (tooltip "Start inferior program...").
+* Set breakpoint using gdb CLI, for example "break _icmpv6_ping".
+* Run the program using gcp CLI, "run".
 * Click Pause button to enter a gdb command.
 
