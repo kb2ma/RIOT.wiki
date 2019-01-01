@@ -13,7 +13,7 @@ Start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). 
 
 ### Running
 * Set breakpoint using gdb CLI, for example "break _icmpv6_ping".
-* Run the program using gcp CLI, "run".
+* Run the program using gdb CLI, "run".
 * For a CLI-based app, you can enter a command at the CLI command line.
 * Click Pause button to enter a gdb command.
 
