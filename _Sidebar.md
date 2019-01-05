@@ -4,7 +4,8 @@
  * [[PR Checklist|RIOT-PR-Checklist]]
  * [[Debugging with gdbgui|Debug-gdbgui]]
  * [[Memory Use Analysis]]
- * [[Deprecation policy draft|Deprecation-policy-draft]]
+ * [[Deprecation policy draft]]
+ * [[Completing CoAP block]]
 
 ## RIOT Standards
  * [[App Development|Standards-Based-Application-Development-in-RIOT]]
