@@ -5,7 +5,7 @@
  * [[Debugging with gdbgui|Debug-gdbgui]]
  * [[Memory Use Analysis]]
  * [[Deprecation policy draft]]
- * [[CoAP Block Client]]
+ * [[Completing CoAP Block]]
 
 ## RIOT Standards
  * [[App Development|Standards-Based-Application-Development-in-RIOT]]
