@@ -36,7 +36,7 @@ Each item below represents a PR.
 
 1. Create coap_opt_add_block(). Condense _slicer...() functions into _slicer2optval(). Use this new function in coap_opt_put_block() and coap_opt_add_block(). Create gcoap test app.
 
-1. Create coap_opt_add_block_control(). Crete gcoap_test_app.
+1. Create coap_opt_add_block_control(). Create gcoap_test_app.
 
 1. Create test app to POST /sha256. It uses coap_opt_put_block1(). Test against existing /sha256 handler. Create a second gcoap test app to use coap_opt_add_block1().
 
