@@ -1,5 +1,15 @@
 Presently, RIOT includes server side implementations of block1 and block2. We would like to add client side implementations. At the same time, we are working to complete the struct-based API as described in [#9309](https://github.com/RIOT-OS/RIOT/issues/9309). So, this document documents how we plan to integrate the client side implementations, including the function names. We break down the approach based on how the option is used -- read or write; and within write, for descriptive or control use.
 
+In this document, _descriptive_ and _control_ are used as described in section 2.1 of RFC 7959:
+
+    Where Block1 is present in a request or Block2 in a response (i.e.,
+    in that message to the payload of which it pertains) it indicates a
+    block-wise transfer and describes how this specific block-wise
+    payload forms part of the entire body being transferred ("descriptive
+    usage").  Where it is present in the opposite direction, it provides
+    additional control on how that payload will be formed or was
+    processed ("control usage").
+
 # Write Option for Descriptive Use 
 In this scenario, we slice up some large content into smaller blocks and send it to the remote endpoint. We have implemented a server GET response for block2, and we wish to add a client POST/PUT request for block1.
 
