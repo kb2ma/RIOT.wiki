@@ -10,7 +10,7 @@ In this document, _descriptive_ and _control_ are used as described in section 2
     additional control on how that payload will be formed or was
     processed ("control usage").
 
-Finally, the _Implementation Notes_ section describes the sequence of PRs to implement this goal.
+Finally, the _Implementation Notes_ section describes the sequence of PRs to implement this goal. See the project page for status.
 
 # Write Option for Descriptive Use 
 In this scenario, we slice up some large content into smaller blocks and send it to the remote endpoint. We have implemented a server GET response for block2, and we wish to add a client POST/PUT request for block1.
