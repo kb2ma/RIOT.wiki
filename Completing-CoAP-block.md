@@ -42,15 +42,15 @@ For either block1 or block2, client or server, the user simply wants to retrieve
 # Implementation Notes
 Each item below represents a PR.
 
-1. Add coap_opt_put_block(). coap_opt_put_block2() already exists.
+- [ ] Add coap_opt_put_block(). coap_opt_put_block2() already exists.
 
-1. Add coap_opt_put_block_control(). Change _sha256_handler() to use coap_opt_put_block1_control() instead of coap_put_block1_ok(), which has a bug. Also deprecate coap_put_block1_ok() and coap_put_block1().
+- [ ] Add coap_opt_put_block_control(). Change _sha256_handler() to use coap_opt_put_block1_control() instead of coap_put_block1_ok(), which has a bug. Also deprecate coap_put_block1_ok() and coap_put_block1().
 
-1. Create coap_opt_add_block(). Condense _slicer...() functions into _slicer2optval(). Use this new function in coap_opt_put_block() and coap_opt_add_block(). Create gcoap test app for /sha256 server.
+- [ ] Create coap_opt_add_block(). Condense _slicer...() functions into _slicer2optval(). Use this new function in coap_opt_put_block() and coap_opt_add_block(). Create gcoap test app for /sha256 server.
 
-1. Create coap_opt_add_block_control(). Create gcoap_test_app for /riot/ver server.
+- [ ] Create coap_opt_add_block_control(). Create gcoap_test_app for /riot/ver server.
 
-1. Create test app to POST /sha256. It uses coap_opt_put_block1(). Test against existing /sha256 handler. Create a second gcoap test app to use coap_opt_add_block1().
+- [ ] Create test app to POST /sha256. It uses coap_opt_put_block1(). Test against existing /sha256 handler. Create a second gcoap test app to use coap_opt_add_block1().
 
-1. Create test app to GET /.well-known/core. It uses coap_opt_put_block2_control(). Test against existing /.well-known/core. Create a second gcoap test app to use coap_opt_add_block2_control().
+- [ ] Create test app to GET /.well-known/core. It uses coap_opt_put_block2_control(). Test against existing /.well-known/core. Create a second gcoap test app to use coap_opt_add_block2_control().
 
