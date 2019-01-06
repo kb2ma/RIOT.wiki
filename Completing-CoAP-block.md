@@ -28,7 +28,7 @@ A client must write a block2 option in the request to receive a particular block
 For either block1 or block2, client or server, the user simply wants to retrieve the block into a coap_block1_t struct. Note we need to rework so the existing coap_get_block1() and coap_get_block2() to be inline. They simply return the value of a new coap_get_block() function as currently implemented in coap_get_block1().
 
 # Implementation Notes
-Each paragraph below represents a PR.
+Each item below represents a PR.
 
 1. Add coap_opt_put_block(). coap_opt_put_block2() already exists.
 
