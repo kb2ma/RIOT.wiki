@@ -29,6 +29,6 @@ For either block1 or block2, client or server, the user simply wants to retrieve
 
 # Implementation Notes
 
-Deprecate coap_put_block1_ok(). It also has a bug.
+Change _sha256_handler() to use coap_opt_put_block1_control() instead of coap_put_block1_ok(), which has a bug. Also deprecate coap_put_block1_ok().
 
 Condense _slicer...() functions into _slicer2optval(). Use this new function in coap_opt_put_block() and coap_opt_add_block(). Create PR for this.
