@@ -21,3 +21,12 @@ $ OUTPUT="COLOR" CFLAGS="-DGCOAP_TOKENLEN=8" make tests-gcoap
 $ make term
 ```
 Also can use `OUTPUT="TEXT"` above. As of this writing, use of `COLOR` is broken on Ubuntu 18.04.
+
+## Running on a board
+```
+$ cd tests/unittests
+$ BOARD="samr21-xpro" OUTPUT="COLOR" make tests-gcoap flash
+$ BOARD="samr21-xpro" make term
+
+# Reset board to see tests run
+```
