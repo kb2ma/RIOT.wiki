@@ -1,0 +1,1 @@
+coap_xxx_init() -- return count of bytes written rather than zero.
