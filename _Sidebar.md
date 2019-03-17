@@ -7,6 +7,7 @@
  * [[Memory Use Analysis]]
  * [[Deprecation policy draft]]
  * [[gcoap nanocoap Convergence]]
+ * [[Create PR for Sibling Repository]]
 
 ## RIOT Standards
  * [[App Development|Standards-Based-Application-Development-in-RIOT]]
