@@ -8,6 +8,7 @@
  * [[Deprecation policy draft]]
  * [[gcoap nanocoap Convergence]]
  * [[Create PR for Sibling Repository]]
+ * [[gcoaps Testing]]
 
 ## RIOT Standards
  * [[App Development|Standards-Based-Application-Development-in-RIOT]]
@@ -16,7 +17,6 @@
  * [[Memory Use|Memory-Use]]
  * [[Functional Tests|Functional-Tests]]
  * [[Unit Tests|Unit-Tests]]
- * [[gcoaps Testing]]
  * [[Archive|https://github.com/kb2ma/RIOT/wiki/gcoap-Archive]]
 
 ## Data Collection
