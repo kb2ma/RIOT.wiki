@@ -16,6 +16,7 @@
  * [[Memory Use|Memory-Use]]
  * [[Functional Tests|Functional-Tests]]
  * [[Unit Tests|Unit-Tests]]
+ * [[gcoaps Testing]]
  * [[Archive|https://github.com/kb2ma/RIOT/wiki/gcoap-Archive]]
 
 ## Data Collection
