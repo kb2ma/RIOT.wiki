@@ -12,7 +12,7 @@ Start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). 
     $ gdbgui "bin/native/gcoap_example.elf tap0"
 
 ### Running
-* For a CLI-based app, delete the initial breakpoint.
+* For a CLI-based app, delete the initial breakpoint in `main()`.
 * Set breakpoint using gdb CLI, for example "break _icmpv6_ping".
 * Run the program using gdb CLI, "run".
 * For a CLI-based app, you can enter a command at the CLI command line.
