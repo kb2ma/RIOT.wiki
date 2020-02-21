@@ -1,3 +1,6 @@
+## Build
+Try building with `TOOLCHAIN=llvm`. It may find issues that gcc misses.
+
 ## Tests
 ``make buildtest`` -- Builds for all boards. Run in example directory. Not sure if changes must be committed before running.
 
