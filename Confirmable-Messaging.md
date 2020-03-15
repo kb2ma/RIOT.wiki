@@ -29,7 +29,7 @@ The server handling at (b) is similar to scenario (1). However, the response is 
 
 The client must set a timeout at (b) to clear the request memo in case it does not receive the semantic response at (d).
 
-The server's semantic response at (d) is treated essentially as a new request. However, the response reuses the token from the original request at (a). This requirement means the server must specify the token for the PDU rather than use the randomly generated value. Also, the response at (d) may be sent non-confirmably, but there are no extra issues with this choice.
+The server's semantic response at (d) is contained in a new confirmable message. However, the response reuses the token from the original request at (a). This requirement means the server must specify the token for the PDU rather than use the randomly generated value. Also, the response at (d) may be sent non-confirmably, but there are no extra issues with this choice.
 
 3. _NON request and response_
 
