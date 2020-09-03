@@ -7,7 +7,11 @@ Compile the program with debug symbols:
 
     $ make all-debug
 
-Start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). For example, to have gdbgui load the executable and break at the first line in main using network interface tap0:
+As of 2020-08 I usually install gdbgui in a pip3 virtual environment, in `~/dev/pip3venv/gdbgui-venv`. So, activate that environment first, with:
+
+    $ . ~/dev/pip3venv/gdbgui-venv/bin/activate
+
+Then start gdbgui as described in its [documentation](https://gdbgui.com/docs.html). For example, to have gdbgui load the executable and break at the first line in main using network interface tap0:
 
     $ gdbgui "bin/native/gcoap_example.elf tap0"
 
